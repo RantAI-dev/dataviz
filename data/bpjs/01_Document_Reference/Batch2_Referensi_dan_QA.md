@@ -1,0 +1,7 @@
+# Referensi dan batas verifikasi Batch 2
+
+- PerBPJS 7/2018 Pasal 18: kuitansi asli bermeterai sebagai administrasi umum FKRTL. Naskah: https://www.peraturan.go.id/files/bn1712-2018.pdf ; teks terindeks: https://law.crpg.info/peraturan/peraturan_bpjs_kesehatan/7/2018 . DOC-17 hanya simulasi, tidak memenuhi pengesahan nyata. Nilai contoh bukan tarif atau nilai klaim aktual.
+- DOC-08: rincian billing tambahan OCR untuk UC-001; bukan kewajiban universal Pasal 20. PerBPJS 1/2018 Pasal 18 menyebut rincian billing dalam konteks gawat darurat tertentu, bukan skenario ini. https://www.peraturan.go.id/files/bn253-2018.pdf
+- DOC-09/10: referensi proses cetak kuitansi dan struk pada Jaksimpus DKI: https://jaksimpus.jakarta.go.id/panduan-penggunaan/kwitansi dan https://jaksimpus.jakarta.go.id/panduan-penggunaan/cetak-dokumen . Ini panduan FKTP, bukan bukti format FKRTL. Hasil pencarian dapat dibaca, pembukaan halaman gagal; bukan blanko asli terverifikasi.
+- Salinan pihak ketiga Perdir 19/2023: https://id.scribd.com/document/790572775/Perdir-19-Tahun-2023-Pedoman-Pengelolaan-Klaim-Pelayanan ; autentisitas dan versi terbaru belum dikonfirmasi.
+- Data episode dan nominal dipertahankan dari paket UC-001 sebelumnya; jumlah rincian diverifikasi Rp7.850.000, nota lab Rp350.000 termasuk di dalamnya. Seluruh layout A/B merupakan variasi sintetis, bukan reproduksi visual sumber asli. Tidak ada blanko asli autentik yang berhasil diverifikasi untuk empat jenis ini. Tidak ada jaminan cakupan semua field rumah sakit atau SOP terbaru.

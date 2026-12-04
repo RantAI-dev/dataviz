@@ -1,0 +1,2 @@
+# UC-001 v1.3 — revisi bahasa dan penanda
+126 PDF: 31 master, 18 blanko, 77 varian digital. Gunakan data uji saja. Nama fasilitas dan petugas adalah rekaan; nomor UJI tidak sah; tidak ada tanda tangan atau meterai asli. Footer DATA UJI dipertahankan. Layout dasar v1.2 dipertahankan; belum autentikasi visual formulir asli. Ground truth teks diekstrak ulang; field terstruktur merupakan konteks sumber. Varian digital dibuat ulang dengan operasi lama; tampilan degradasi tidak identik piksel. Referensi batch merupakan catatan historis, bukan sertifikasi.

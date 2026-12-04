@@ -1,0 +1,21 @@
+# Secrets & local env
+.env
+*.env.local
+backend/.env
+
+# OS / WSL metadata
+*:Zone.Identifier
+.DS_Store
+
+# Raw archive (already extracted under data/bpjs/)
+*.zip
+
+# Python / Backend runtime
+backend/.venv/
+backend/__pycache__/
+backend/storage/
+*.pyc
+
+# Node / Frontend build
+frontend/node_modules/
+frontend/dist/

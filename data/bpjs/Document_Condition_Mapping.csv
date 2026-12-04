@@ -1,0 +1,78 @@
+﻿file,document_id,source,condition,method,render_dpi,operations,removed_occurrences,expected_behavior
+T001_DOC-01_scan_normal.pdf,DOC-01,DOC-01_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T002_DOC-02_scan_normal.pdf,DOC-02,DOC-02_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T003_DOC-03_scan_normal.pdf,DOC-03,DOC-03_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T004_DOC-04_scan_normal.pdf,DOC-04,DOC-04_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T005_DOC-05_scan_normal.pdf,DOC-05,DOC-05_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T006_DOC-06_scan_normal.pdf,DOC-06,DOC-06_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T007_DOC-07_scan_normal.pdf,DOC-07,DOC-07_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T008_DOC-08_scan_normal.pdf,DOC-08,DOC-08_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T009_DOC-09_scan_normal.pdf,DOC-09,DOC-09_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T010_DOC-10_scan_normal.pdf,DOC-10,DOC-10_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T011_DOC-11_scan_normal.pdf,DOC-11,DOC-11_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T012_DOC-12_scan_normal.pdf,DOC-12,DOC-12_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T013_DOC-13_scan_normal.pdf,DOC-13,DOC-13_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T014_DOC-14_scan_normal.pdf,DOC-14,DOC-14_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T015_DOC-15_scan_normal.pdf,DOC-15,DOC-15_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T016_DOC-16_scan_normal.pdf,DOC-16,DOC-16_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T017_DOC-17_scan_normal.pdf,DOC-17,DOC-17_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T018_DOC-18_scan_normal.pdf,DOC-18,DOC-18_Master_A.pdf,scan_normal,digital,180,[],[],compare source text; mark uncertain if unreadable
+T019_DOC-01_rot_180.pdf,DOC-01,DOC-01_Master_A.pdf,rot_180,digital,180,"[('rotate', 180)]",[],compare source text; mark uncertain if unreadable
+T020_DOC-02_rot_90.pdf,DOC-02,DOC-02_Master_A.pdf,rot_90,digital,180,"[('rotate', 90)]",[],compare source text; mark uncertain if unreadable
+T021_DOC-03_rot_270.pdf,DOC-03,DOC-03_Master_A.pdf,rot_270,digital,180,"[('rotate', 270)]",[],compare source text; mark uncertain if unreadable
+T022_DOC-04_rot_15.pdf,DOC-04,DOC-04_Master_A.pdf,rot_15,digital,180,"[('rotate', 15)]",[],compare source text; mark uncertain if unreadable
+T023_DOC-05_rot_-5.pdf,DOC-05,DOC-05_Master_A.pdf,rot_-5,digital,180,"[('rotate', -5)]",[],compare source text; mark uncertain if unreadable
+T024_DOC-06_rot_30.pdf,DOC-06,DOC-06_Master_A.pdf,rot_30,digital,180,"[('rotate', 30)]",[],compare source text; mark uncertain if unreadable
+T025_DOC-07_rot_180.pdf,DOC-07,DOC-07_Master_A.pdf,rot_180,digital,180,"[('rotate', 180)]",[],compare source text; mark uncertain if unreadable
+T026_DOC-08_rot_90.pdf,DOC-08,DOC-08_Master_A.pdf,rot_90,digital,180,"[('rotate', 90)]",[],compare source text; mark uncertain if unreadable
+T027_DOC-09_rot_270.pdf,DOC-09,DOC-09_Master_A.pdf,rot_270,digital,180,"[('rotate', 270)]",[],compare source text; mark uncertain if unreadable
+T028_DOC-10_rot_15.pdf,DOC-10,DOC-10_Master_A.pdf,rot_15,digital,180,"[('rotate', 15)]",[],compare source text; mark uncertain if unreadable
+T029_DOC-11_rot_-5.pdf,DOC-11,DOC-11_Master_A.pdf,rot_-5,digital,180,"[('rotate', -5)]",[],compare source text; mark uncertain if unreadable
+T030_DOC-12_rot_30.pdf,DOC-12,DOC-12_Master_A.pdf,rot_30,digital,180,"[('rotate', 30)]",[],compare source text; mark uncertain if unreadable
+T031_DOC-13_rot_180.pdf,DOC-13,DOC-13_Master_A.pdf,rot_180,digital,180,"[('rotate', 180)]",[],compare source text; mark uncertain if unreadable
+T032_DOC-14_rot_90.pdf,DOC-14,DOC-14_Master_A.pdf,rot_90,digital,180,"[('rotate', 90)]",[],compare source text; mark uncertain if unreadable
+T033_DOC-15_rot_270.pdf,DOC-15,DOC-15_Master_A.pdf,rot_270,digital,180,"[('rotate', 270)]",[],compare source text; mark uncertain if unreadable
+T034_DOC-16_rot_15.pdf,DOC-16,DOC-16_Master_A.pdf,rot_15,digital,180,"[('rotate', 15)]",[],compare source text; mark uncertain if unreadable
+T035_DOC-17_rot_-5.pdf,DOC-17,DOC-17_Master_A.pdf,rot_-5,digital,180,"[('rotate', -5)]",[],compare source text; mark uncertain if unreadable
+T036_DOC-18_rot_30.pdf,DOC-18,DOC-18_Master_A.pdf,rot_30,digital,180,"[('rotate', 30)]",[],compare source text; mark uncertain if unreadable
+T037_DOC-01_blur.pdf,DOC-01,DOC-01_Master_A.pdf,blur,digital,180,"[('blur', 2.4)]",[],compare source text; mark uncertain if unreadable
+T038_DOC-02_low_res.pdf,DOC-02,DOC-02_Master_A.pdf,low_res,digital,72,[],[],compare source text; mark uncertain if unreadable
+T039_DOC-03_fade.pdf,DOC-03,DOC-03_Master_A.pdf,fade,digital,180,"[('fade', 0.72)]",[],compare source text; mark uncertain if unreadable
+T040_DOC-04_compression.pdf,DOC-04,DOC-04_Master_A.pdf,compression,digital,120,"[('jpeg', 8)]",[],compare source text; mark uncertain if unreadable
+T041_DOC-05_dark.pdf,DOC-05,DOC-05_Master_A.pdf,dark,digital,180,"[('dark', 0.45)]",[],compare source text; mark uncertain if unreadable
+T042_DOC-06_shadow.pdf,DOC-06,DOC-06_Master_A.pdf,shadow,digital,180,"[('shadow', 1)]",[],compare source text; mark uncertain if unreadable
+T043_DOC-07_low_contrast.pdf,DOC-07,DOC-07_Master_A.pdf,low_contrast,digital,180,"[('contrast', 0.22)]",[],compare source text; mark uncertain if unreadable
+T044_DOC-08_blur_heavy.pdf,DOC-08,DOC-08_Master_A.pdf,blur_heavy,digital,150,"[('blur', 4.0)]",[],compare source text; mark uncertain if unreadable
+T045_DOC-09_low_res.pdf,DOC-09,DOC-09_Master_A.pdf,low_res,digital,100,[],[],compare source text; mark uncertain if unreadable
+T046_DOC-10_blur.pdf,DOC-10,DOC-10_Master_A.pdf,blur,digital,180,"[('blur', 2.4)]",[],compare source text; mark uncertain if unreadable
+T047_DOC-11_low_res.pdf,DOC-11,DOC-11_Master_A.pdf,low_res,digital,72,[],[],compare source text; mark uncertain if unreadable
+T048_DOC-12_fade.pdf,DOC-12,DOC-12_Master_A.pdf,fade,digital,180,"[('fade', 0.72)]",[],compare source text; mark uncertain if unreadable
+T049_DOC-13_compression.pdf,DOC-13,DOC-13_Master_A.pdf,compression,digital,120,"[('jpeg', 8)]",[],compare source text; mark uncertain if unreadable
+T050_DOC-14_dark.pdf,DOC-14,DOC-14_Master_A.pdf,dark,digital,180,"[('dark', 0.45)]",[],compare source text; mark uncertain if unreadable
+T051_DOC-15_shadow.pdf,DOC-15,DOC-15_Master_A.pdf,shadow,digital,180,"[('shadow', 1)]",[],compare source text; mark uncertain if unreadable
+T052_DOC-16_low_contrast.pdf,DOC-16,DOC-16_Master_A.pdf,low_contrast,digital,180,"[('contrast', 0.22)]",[],compare source text; mark uncertain if unreadable
+T053_DOC-17_blur_heavy.pdf,DOC-17,DOC-17_Master_A.pdf,blur_heavy,digital,150,"[('blur', 4.0)]",[],compare source text; mark uncertain if unreadable
+T054_DOC-18_low_res.pdf,DOC-18,DOC-18_Master_A.pdf,low_res,digital,100,[],[],compare source text; mark uncertain if unreadable
+T055_DOC-09_tanggal_kosong.pdf,DOC-09,DOC-09_Master_A.pdf,tanggal_kosong,digital,180,[],['27/11/2026'],read visible text only
+T056_DOC-09_tanggal_tertutup.pdf,DOC-09,DOC-09_Master_A.pdf,tanggal_tertutup,digital,180,[],['27/11/2026'],read visible text only
+T057_DOC-10_tanggal_tertutup.pdf,DOC-10,DOC-10_Master_A.pdf,tanggal_tertutup,digital,180,[],['23/11/2026'],read visible text only
+T058_DOC-10_nominal_kosong.pdf,DOC-10,DOC-10_Master_A.pdf,nominal_kosong,digital,180,[],['Rp350.000'],read visible text only
+T059_DOC-09_nominal_tertutup.pdf,DOC-09,DOC-09_Master_A.pdf,nominal_tertutup,digital,180,[],['Rp7.850.000'],read visible text only
+T060_DOC-03_diagnosis_kosong.pdf,DOC-03,DOC-03_Master_A.pdf,diagnosis_kosong,digital,180,[],['Pneumonia unspecified - J18.9'],read visible text only
+T061_DOC-01_nomor_sep_tertutup.pdf,DOC-01,DOC-01_Master_A.pdf,nomor_sep_tertutup,digital,180,[],['UJI-SEP-0001'],read visible text only
+T062_DOC-08_nama_tertutup.pdf,DOC-08,DOC-08_Master_A.pdf,nama_tertutup,digital,180,[],['Rizky Aditya Pratama'],read visible text only
+T063_DOC-05_hasil_lab_tertutup.pdf,DOC-05,DOC-05_Master_A.pdf,hasil_lab_tertutup,digital,180,[],['12.500'],read visible text only
+T064_DOC-07_tanggal_kosong.pdf,DOC-07,DOC-07_Master_A.pdf,tanggal_kosong,digital,180,[],['23/11/2026'],read visible text only
+T065_DOC-09_form_kosong_scan.pdf,DOC-09,DOC-09_Blanko.pdf,form_kosong_scan,digital,180,[],[],compare source text; mark uncertain if unreadable
+T066_DOC-10_form_kosong_scan.pdf,DOC-10,DOC-10_Blanko.pdf,form_kosong_scan,digital,180,[],[],compare source text; mark uncertain if unreadable
+T067_DOC-09_rot180_blur.pdf,DOC-09,DOC-09_Master_A.pdf,rot180_blur,digital,180,"[('rotate', 180), ('blur', 2)]",[],compare source text; mark uncertain if unreadable
+T068_DOC-10_pudar_kompresi.pdf,DOC-10,DOC-10_Master_A.pdf,pudar_kompresi,digital,120,"[('fade', 0.7), ('jpeg', 10)]",[],compare source text; mark uncertain if unreadable
+T069_DOC-03_miring_lowres.pdf,DOC-03,DOC-03_Master_A.pdf,miring_lowres,digital,100,"[('rotate', 15), ('blur', 1)]",[],compare source text; mark uncertain if unreadable
+T070_DOC-05_shadow_blur.pdf,DOC-05,DOC-05_Master_A.pdf,shadow_blur,digital,180,"[('shadow', 1), ('blur', 2)]",[],compare source text; mark uncertain if unreadable
+T071_DOC-08_rot90_kontras.pdf,DOC-08,DOC-08_Master_A.pdf,rot90_kontras,digital,150,"[('rotate', 90), ('contrast', 0.3)]",[],compare source text; mark uncertain if unreadable
+T072_DOC-07_gelap_blur.pdf,DOC-07,DOC-07_Master_A.pdf,gelap_blur,digital,150,"[('dark', 0.5), ('blur', 2)]",[],compare source text; mark uncertain if unreadable
+T073_paket_scan.pdf,PACKAGE,1;2;3;5;6;7;8;9;10;11;12;13;14;15;16;17;18;4,paket_scan,digital,150,normal,,process pages in order; empty page has no text
+T074_paket_rotasi.pdf,PACKAGE,1;3;8;9;10,paket_rotasi,digital,150,rotate,,process pages in order; empty page has no text
+T075_paket_halaman_kosong.pdf,PACKAGE,3;None;5;7,paket_halaman_kosong,digital,150,normal,,process pages in order; empty page has no text
+T076_paket_duplikat.pdf,PACKAGE,9;10;9,paket_duplikat,digital,150,normal,,process pages in order; empty page has no text
+T077_halaman_putih.pdf,PACKAGE,None,halaman_putih,digital,150,normal,,process pages in order; empty page has no text

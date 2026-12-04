@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* BPJS Institutional Clinical design tokens */
+@theme {
+  --font-sans: "Source Sans 3", "Source Sans Pro", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-canvas: #f5f8f7;
+  --color-surface: #ffffff;
+  --color-line: #d8e2e0;
+  --color-line-soft: #e6eeec;
+  --color-subtle: #eef3f2;
+  --color-ink: #17324d;
+  --color-ink-2: #3e5670;
+  --color-muted: #5b6f82;
+  --color-faint: #8798a8;
+
+  --color-brand: #145680;
+  --color-brand-600: #0f4767;
+  --color-brand-tint: #e8f1f7;
+  --color-brand-line: #a9c7dc;
+
+  --color-ok: #146746;
+  --color-ok-tint: #ebf6f1;
+  --color-ok-line: #a6d3bf;
+
+  --color-warn: #805000;
+  --color-warn-tint: #fef6e7;
+  --color-warn-line: #e6c58a;
+
+  --color-risk: #9b303b;
+  --color-risk-tint: #fdf0f1;
+  --color-risk-line: #e3aab0;
+
+  --shadow-card: 0 1px 2px rgba(23, 50, 77, 0.05), 0 1px 1px rgba(23, 50, 77, 0.03);
+  --shadow-pop: 0 12px 32px -8px rgba(23, 50, 77, 0.22), 0 2px 6px rgba(23, 50, 77, 0.08);
+  --shadow-page: 0 1px 3px rgba(23, 50, 77, 0.12), 0 8px 24px -12px rgba(23, 50, 77, 0.25);
+
+  --animate-pulse-ring: pulse-ring 1.8s ease-out infinite;
+  --animate-flash: flash 1.6s ease-out 1;
+  --animate-indeterminate: indeterminate 1.4s ease-in-out infinite;
+  --animate-fade-in: fade-in 0.25s ease-out both;
+
+  @keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgba(20, 86, 128, 0.45); }
+    70% { box-shadow: 0 0 0 10px rgba(20, 86, 128, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(20, 86, 128, 0); }
+  }
+  @keyframes flash {
+    0% { box-shadow: 0 0 0 3px rgba(20, 86, 128, 0.55); }
+    100% { box-shadow: 0 0 0 0 rgba(20, 86, 128, 0); }
+  }
+  @keyframes indeterminate {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(250%); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(2px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: #cfe2ef;
+  }
+}
+
+@utility num {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #c3d0ce transparent;
+}
+
+/* Bounding-box overlay tones */
+.bbox {
+  position: absolute;
+  border-radius: 3px;
+  transition: box-shadow 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+.bbox[data-tone="ok"] { border: 1.5px solid rgba(20, 103, 70, 0.55); background: rgba(20, 103, 70, 0.07); }
+.bbox[data-tone="warn"] { border: 2px dashed #805000; background: rgba(128, 80, 0, 0.12); }
+.bbox[data-tone="risk"] { border: 2px solid #9b303b; background: rgba(155, 48, 59, 0.12); }
+.bbox[data-tone="info"] { border: 1.5px solid rgba(20, 86, 128, 0.6); background: rgba(20, 86, 128, 0.07); }
+.bbox:hover { background-color: rgba(20, 86, 128, 0.16); border-color: #145680; }
+.bbox[data-selected="true"] {
+  border-width: 2.5px;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(20, 86, 128, 0.45);
+  z-index: 3;
+}
+.bbox[data-selected="true"][data-tone="warn"] { box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(128, 80, 0, 0.45); }
+.bbox[data-selected="true"][data-tone="risk"] { box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(155, 48, 59, 0.45); }
+.bbox-empty[data-tone="warn"] {
+  background-image: repeating-linear-gradient(135deg, rgba(128, 80, 0, 0.16) 0 6px, transparent 6px 12px);
+}
+.bbox[data-dim="true"] { opacity: 0.35; }
+.bbox[data-dim="true"]:hover { opacity: 1; }
+
+/* Paper texture for the viewer stage */
+.viewer-stage {
+  background-color: #e9eff0;
+  background-image: radial-gradient(rgba(23, 50, 77, 0.07) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.code-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #c3d0ce transparent;
+}

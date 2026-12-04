@@ -1,0 +1,1894 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mockup UI — Verifikasi Dokumen Klaim BPJS Berbasis AI</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans, "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--foreground, #17324D);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .app {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  /* Surfaces */
+  .box {
+    background: var(--card, #FFFFFF);
+    border: 1px solid var(--border, #D8E2E0);
+    border-radius: var(--radius, 10px);
+    padding: 14px 16px;
+  }
+  .box-tight {
+    background: var(--card, #FFFFFF);
+    border: 1px solid var(--border, #D8E2E0);
+    border-radius: var(--radius, 10px);
+    padding: 10px 14px;
+  }
+  .muted-surface {
+    background: var(--muted, #F1F5F4);
+    border: 1px solid var(--border, #D8E2E0);
+    border-radius: calc(var(--radius, 10px) - 2px);
+  }
+
+  .mono {
+    font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 12px;
+  }
+  .text-muted { color: var(--muted-foreground, #556B7F); }
+  .text-xs { font-size: 11.5px; }
+  .text-sm { font-size: 13px; }
+  .fw-600 { font-weight: 600; }
+  .fw-700 { font-weight: 700; }
+
+  /* Case Header */
+  .header-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .case-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .case-title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    border: 1px solid var(--border, #D8E2E0);
+    background: var(--secondary, #EDF2F1);
+    color: var(--secondary-foreground, var(--foreground, #17324D));
+    white-space: nowrap;
+  }
+  .pill-info {
+    border-color: color-mix(in srgb, var(--info, #145680) 35%, transparent);
+    background: color-mix(in srgb, var(--info, #145680) 12%, transparent);
+    color: var(--info, #145680);
+  }
+  .pill-success {
+    border-color: color-mix(in srgb, var(--success, #146746) 35%, transparent);
+    background: color-mix(in srgb, var(--success, #146746) 13%, transparent);
+    color: var(--success, #146746);
+  }
+  .pill-warning {
+    border-color: color-mix(in srgb, var(--warning, #805000) 40%, transparent);
+    background: color-mix(in srgb, var(--warning, #805000) 14%, transparent);
+    color: var(--warning, #805000);
+  }
+  .pill-danger {
+    border-color: color-mix(in srgb, var(--destructive, #9B303B) 40%, transparent);
+    background: color-mix(in srgb, var(--destructive, #9B303B) 14%, transparent);
+    color: var(--destructive, #9B303B);
+  }
+
+  .meta-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin-top: 4px;
+    font-size: 12.5px;
+    color: var(--muted-foreground, #556B7F);
+  }
+  .meta-strip strong { color: var(--foreground, #17324D); font-weight: 600; }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .billing-chip {
+    text-align: right;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--muted, #F1F5F4);
+    border: 1px solid var(--border, #D8E2E0);
+  }
+  .billing-chip .lbl { font-size: 10.5px; color: var(--muted-foreground, #556B7F); display: block; }
+  .billing-chip .val { font-size: 14px; font-weight: 700; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--border, #D8E2E0);
+    background: var(--secondary, #EDF2F1);
+    color: var(--foreground, #17324D);
+    transition: opacity 0.15s, border-color 0.15s, background 0.15s;
+    font-family: inherit;
+  }
+  .btn:hover { opacity: 0.9; border-color: var(--info, #145680); }
+  .btn-primary {
+    background: var(--primary, #145680);
+    color: var(--primary-foreground, #FFFFFF);
+    border-color: var(--primary, #145680);
+  }
+  .btn-sm { padding: 5px 10px; font-size: 12px; }
+
+  /* Scenario Bar */
+  .scenario-bar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border, #D8E2E0);
+  }
+  .scenario-btn {
+    text-align: left;
+    padding: 7px 9px;
+    border-radius: 8px;
+    border: 1px solid var(--border, #D8E2E0);
+    background: var(--muted, #F4F7F6);
+    color: var(--foreground, #17324D);
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .scenario-btn:hover { border-color: var(--info, #145680); }
+  .scenario-btn.active {
+    background: color-mix(in srgb, var(--info, #145680) 11%, var(--card, #FFFFFF));
+    border-color: var(--info, #145680);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--info, #145680) 35%, transparent);
+  }
+  .sc-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .sc-name {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .dot-success { background: var(--success, #146746); }
+  .dot-warning { background: var(--warning, #805000); }
+  .dot-danger { background: var(--destructive, #9B303B); }
+  .dot-info { background: var(--info, #145680); }
+
+  /* 4-Stage Pipeline Tracer */
+  .tracer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .stage-card {
+    border: 1px solid var(--border, #D8E2E0);
+    border-radius: 8px;
+    padding: 8px 10px;
+    background: var(--muted, #F5F8F7);
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+    position: relative;
+  }
+  .stage-card:hover { border-color: var(--info, #145680); }
+  .stage-card.done {
+    background: var(--card, #FFFFFF);
+    border-color: color-mix(in srgb, var(--success, #146746) 40%, var(--border, #D8E2E0));
+  }
+  .stage-card.running {
+    background: color-mix(in srgb, var(--info, #145680) 10%, var(--card, #FFFFFF));
+    border-color: var(--info, #145680);
+  }
+  .stage-card.pending { opacity: 0.55; }
+  .stage-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+  .stage-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    font-size: 10.5px;
+    font-weight: 700;
+    background: var(--secondary, #E5ECEA);
+    color: var(--foreground, #17324D);
+    flex-shrink: 0;
+  }
+  .stage-card.done .stage-num {
+    background: var(--success, #146746);
+    color: #fff;
+  }
+  .stage-card.running .stage-num {
+    background: var(--info, #145680);
+    color: #fff;
+  }
+  .stage-meta {
+    margin-top: 4px;
+    font-size: 11px;
+    color: var(--muted-foreground, #556B7F);
+    line-height: 1.35;
+  }
+  .stage-subrows {
+    margin-top: 5px;
+    padding-top: 5px;
+    border-top: 1px dashed var(--border, #D8E2E0);
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 10.5px;
+  }
+  .subrow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* Decision Banner (Reserved slot) */
+  .decision-banner {
+    border-radius: var(--radius, 10px);
+    padding: 14px 16px;
+    border: 1.5px solid var(--border, #D8E2E0);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    min-height: 84px;
+  }
+  .decision-banner.verdict-approved {
+    border-color: color-mix(in srgb, var(--success, #146746) 50%, transparent);
+    background: color-mix(in srgb, var(--success, #146746) 10%, var(--card, #FFFFFF));
+  }
+  .decision-banner.verdict-incomplete {
+    border-color: color-mix(in srgb, var(--warning, #805000) 55%, transparent);
+    background: color-mix(in srgb, var(--warning, #805000) 11%, var(--card, #FFFFFF));
+  }
+  .decision-banner.verdict-fraud {
+    border-color: color-mix(in srgb, var(--destructive, #9B303B) 55%, transparent);
+    background: color-mix(in srgb, var(--destructive, #9B303B) 11%, var(--card, #FFFFFF));
+  }
+  .decision-banner.verdict-running {
+    border-color: color-mix(in srgb, var(--info, #145680) 50%, transparent);
+    background: color-mix(in srgb, var(--info, #145680) 9%, var(--card, #FFFFFF));
+  }
+  .verdict-label {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .verdict-approved .verdict-label { color: var(--success, #146746); }
+  .verdict-incomplete .verdict-label { color: var(--warning, #805000); }
+  .verdict-fraud .verdict-label { color: var(--destructive, #9B303B); }
+  .verdict-running .verdict-label { color: var(--info, #145680); }
+  .verdict-reason {
+    margin-top: 4px;
+    font-size: 13.5px;
+    color: var(--foreground, #17324D);
+  }
+
+  /* Main Tabs */
+  .tabs-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border-bottom: 1px solid var(--border, #D8E2E0);
+    padding-bottom: 0;
+  }
+  .tabs-left {
+    display: flex;
+    gap: 4px;
+  }
+  .tab-btn {
+    padding: 8px 14px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--muted-foreground, #556B7F);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: -1px;
+  }
+  .tab-btn:hover { color: var(--foreground, #17324D); }
+  .tab-btn.active {
+    color: var(--info, #145680);
+    border-bottom-color: var(--info, #145680);
+  }
+  .tab-count {
+    font-size: 10.5px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: var(--secondary, #E5ECEA);
+    color: var(--foreground, #17324D);
+  }
+
+  /* Summary Grid */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 12px;
+  }
+  .section-title {
+    margin: 0 0 8px 0;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--muted-foreground, #556B7F);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  /* Findings */
+  .finding-card {
+    border: 1px solid var(--border, #D8E2E0);
+    border-left: 3.5px solid var(--warning, #805000);
+    border-radius: 8px;
+    padding: 10px 12px;
+    background: var(--card, #FFFFFF);
+    cursor: pointer;
+    transition: border-color 0.15s, transform 0.1s;
+    margin-bottom: 8px;
+  }
+  .finding-card:last-child { margin-bottom: 0; }
+  .finding-card:hover {
+    border-color: var(--info, #145680);
+    border-left-color: var(--info, #145680);
+  }
+  .finding-card.sev-fraud { border-left-color: var(--destructive, #9B303B); }
+  .finding-card.sev-pass { border-left-color: var(--success, #146746); }
+  .finding-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .finding-title { font-weight: 700; font-size: 13.5px; }
+  .finding-desc { font-size: 12.5px; color: var(--muted-foreground, #556B7F); margin-top: 3px; }
+  .finding-foot {
+    margin-top: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 11.5px;
+  }
+  .evidence-link {
+    color: var(--info, #145680);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* Score Breakdown */
+  .score-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .score-big {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .score-row {
+    margin-bottom: 9px;
+  }
+  .score-row-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  .bar-track {
+    height: 7px;
+    border-radius: 999px;
+    background: var(--secondary, #E5ECEA);
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--info, #145680);
+    transition: width 0.35s ease;
+  }
+  .bar-fill.ok { background: var(--success, #146746); }
+  .bar-fill.warn { background: var(--warning, #805000); }
+  .bar-fill.bad { background: var(--destructive, #9B303B); }
+
+  .gate-flags {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border, #D8E2E0);
+  }
+  .gate-box {
+    padding: 7px 9px;
+    border-radius: 7px;
+    background: var(--muted, #F4F7F6);
+    border: 1px solid var(--border, #D8E2E0);
+    font-size: 11.5px;
+  }
+  .gate-box .k { color: var(--muted-foreground, #556B7F); font-size: 10.5px; display: block; }
+  .gate-box .v { font-weight: 700; margin-top: 2px; display: block; }
+
+  /* Rule Checklist */
+  .rule-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+  .rule-table tr {
+    border-bottom: 1px solid var(--border, #E5ECEA);
+  }
+  .rule-table tr:last-child { border-bottom: none; }
+  .rule-table td {
+    padding: 7px 4px;
+    vertical-align: top;
+  }
+  .rule-clickable { cursor: pointer; }
+  .rule-clickable:hover { background: color-mix(in srgb, var(--info, #145680) 6%, transparent); }
+
+  /* Evidence Workspace */
+  .evidence-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .doc-rail-strip {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+  }
+  .doc-chip {
+    flex-shrink: 0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border, #D8E2E0);
+    background: var(--muted, #F4F7F6);
+    color: var(--foreground, #17324D);
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: inherit;
+  }
+  .doc-chip.active {
+    background: color-mix(in srgb, var(--info, #145680) 12%, var(--card, #FFFFFF));
+    border-color: var(--info, #145680);
+    font-weight: 700;
+  }
+
+  .evidence-split {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 12px;
+    align-items: start;
+  }
+
+  /* Simulated Paper Document Canvas */
+  .doc-stage {
+    background: var(--muted, #EDF2F1);
+    border: 1px solid var(--border, #D8E2E0);
+    border-radius: 8px;
+    padding: 10px;
+  }
+  .doc-stage-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11.5px;
+    margin-bottom: 8px;
+    color: var(--muted-foreground, #556B7F);
+  }
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .paper-page {
+    background: var(--card, #FFFFFF);
+    border: 1px solid var(--border, #CBD5D3);
+    border-radius: 6px;
+    padding: 10px 11px;
+    font-size: 11.5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  .paper-page.lowlight {
+    filter: brightness(0.92) contrast(0.92);
+  }
+  .paper-hdr {
+    border-bottom: 1.5px solid var(--foreground, #17324D);
+    padding-bottom: 5px;
+    margin-bottom: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px;
+  }
+  .paper-hdr .rs { font-weight: 800; font-size: 11px; letter-spacing: 0.02em; }
+  .paper-hdr .form-no { font-size: 10px; color: var(--muted-foreground, #556B7F); }
+  .paper-title {
+    text-align: center;
+    font-weight: 800;
+    font-size: 11.5px;
+    margin-bottom: 7px;
+    letter-spacing: 0.02em;
+  }
+  .paper-field {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    margin-bottom: 3px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .paper-field:hover {
+    background: color-mix(in srgb, var(--info, #145680) 8%, transparent);
+  }
+  .paper-field.hl-active {
+    border-color: var(--info, #145680);
+    background: color-mix(in srgb, var(--info, #145680) 14%, transparent);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--info, #145680) 30%, transparent);
+  }
+  .paper-field.hl-warn {
+    border: 1.5px dashed var(--warning, #805000);
+    background: color-mix(in srgb, var(--warning, #805000) 13%, transparent);
+  }
+  .paper-field.hl-danger {
+    border: 1.5px solid var(--destructive, #9B303B);
+    background: color-mix(in srgb, var(--destructive, #9B303B) 13%, transparent);
+  }
+  .paper-field.hl-ok {
+    border: 1px solid color-mix(in srgb, var(--success, #146746) 45%, transparent);
+    background: color-mix(in srgb, var(--success, #146746) 9%, transparent);
+  }
+  .pf-k { color: var(--muted-foreground, #556B7F); flex-shrink: 0; }
+  .pf-v { font-weight: 600; text-align: right; word-break: break-word; }
+  .pf-v.handwritten { font-style: italic; font-family: Georgia, "Times New Roman", serif; }
+  .pf-v.redacted {
+    background: var(--foreground, #17324D);
+    color: var(--card, #FFFFFF);
+    padding: 0 6px;
+    border-radius: 2px;
+    font-size: 10px;
+  }
+  .paper-watermark {
+    margin-top: 8px;
+    padding-top: 5px;
+    border-top: 1px dashed var(--border, #D8E2E0);
+    text-align: center;
+    font-size: 9.5px;
+    color: var(--muted-foreground, #556B7F);
+    letter-spacing: 0.04em;
+  }
+
+  /* Inspector */
+  .subtabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 8px;
+    background: var(--muted, #F1F5F4);
+    padding: 3px;
+    border-radius: 7px;
+  }
+  .subtab-btn {
+    flex: 1;
+    border: none;
+    background: transparent;
+    color: var(--muted-foreground, #556B7F);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 6px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .subtab-btn.active {
+    background: var(--card, #FFFFFF);
+    color: var(--foreground, #17324D);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  }
+  .field-row {
+    padding: 7px 8px;
+    border-radius: 7px;
+    border: 1px solid var(--border, #E5ECEA);
+    margin-bottom: 6px;
+    cursor: pointer;
+    transition: border-color 0.15s;
+  }
+  .field-row:hover, .field-row.selected {
+    border-color: var(--info, #145680);
+    background: color-mix(in srgb, var(--info, #145680) 6%, transparent);
+  }
+  .field-row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+  }
+  .field-row-val {
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-top: 3px;
+  }
+  .field-row-meta {
+    font-size: 10.5px;
+    color: var(--muted-foreground, #556B7F);
+    margin-top: 2px;
+  }
+  .code-block {
+    background: var(--code-background, #F4F6F8);
+    border: 1px solid var(--border, #D8E2E0);
+    border-radius: 7px;
+    padding: 9px 10px;
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: 11px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-height: 290px;
+    overflow: auto;
+    margin: 0;
+  }
+
+  /* Audit View */
+  .audit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .kv-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12.5px;
+  }
+  .kv-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--border, #E5ECEA);
+  }
+  .kv-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .input, select, textarea {
+    width: 100%;
+    padding: 7px 9px;
+    border-radius: 7px;
+    border: 1px solid var(--border, #D8E2E0);
+    background: var(--background, #FFFFFF);
+    color: var(--foreground, #17324D);
+    font-family: inherit;
+    font-size: 12.5px;
+  }
+
+  /* Palette Strip */
+  .palette-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11.5px;
+  }
+  .swatches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .swatch {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+  }
+  .swatch-box {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    border: 1px solid var(--border, #CBD5D3);
+    display: inline-block;
+  }
+
+  .hidden { display: none !important; }
+
+  @media (max-width: 620px) {
+    .scenario-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tracer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .summary-grid, .evidence-split, .compare-grid, .audit-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- 1. CASE HEADER & SCENARIO SELECTOR -->
+  <div class="box">
+    <div class="header-top" style="align-items:center;">
+      <div class="case-title-row">
+        <h1 class="case-title">Verifikasi Dokumen Klaim</h1>
+        <span class="pill pill-info mono">UC-001</span>
+        <span class="pill">Simulasi • Data sintetis</span>
+      </div>
+      <div class="header-right">
+        <div class="billing-chip">
+          <span class="lbl">Total billing RS</span>
+          <span class="val">Rp7.850.000</span>
+        </div>
+        <button id="runBtn" class="btn btn-primary" onclick="simulateRun()">
+          ▶ Mulai verifikasi
+        </button>
+      </div>
+    </div>
+    <div class="meta-strip" style="margin-top:8px;">
+      <span><strong>RS Nusa Arunika</strong></span>
+      <span>Pasien: <strong>Rizky Aditya Pratama</strong> (<span class="mono">UJI-RM-0001</span>)</span>
+      <span>Rawat Inap: <strong>23–27 Nov 2026</strong></span>
+      <span>Profil: <strong class="mono">UC001-v1</strong></span>
+    </div>
+
+    <div class="scenario-bar" id="scenarioBar"></div>
+  </div>
+
+  <!-- 2. PERSISTENT 4-STAGE PIPELINE TRACER -->
+  <div class="box-tight">
+    <div class="tracer-grid" id="tracerGrid"></div>
+  </div>
+
+  <!-- 3. RESERVED DECISION BANNER -->
+  <div id="decisionBanner" class="decision-banner verdict-incomplete"></div>
+
+  <!-- 4. WORKSPACE TABS & BODY -->
+  <div class="box">
+    <div class="tabs-bar">
+      <div class="tabs-left">
+        <button class="tab-btn active" data-tab="ringkasan" onclick="switchTab('ringkasan')">
+          Ringkasan <span class="tab-count" id="tabFindingCount">2</span>
+        </button>
+        <button class="tab-btn" data-tab="bukti" onclick="switchTab('bukti')">
+          Bukti dokumen <span class="tab-count" id="tabDocCount">8</span>
+        </button>
+        <button class="tab-btn" data-tab="riwayat" onclick="switchTab('riwayat')">
+          Riwayat &amp; Audit
+        </button>
+      </div>
+      <span class="pill" id="originBadge">Sumber: Langsung (SSE)</span>
+    </div>
+
+    <!-- TAB 1: RINGKASAN -->
+    <div id="view-ringkasan" style="margin-top: 12px;">
+      <div class="summary-grid">
+        <div>
+          <div class="section-title">
+            <span>Temuan Utama</span>
+            <span class="text-xs text-muted" style="white-space:nowrap;">Klik → Bukti Asli</span>
+          </div>
+          <div id="findingsList"></div>
+
+          <div style="margin-top: 14px;">
+            <div class="section-title">
+              <span>Penilaian Kontekstual AI (LLM Judge)</span>
+              <span id="judgeStatusPill" class="pill"></span>
+            </div>
+            <div class="muted-surface" style="padding: 10px 12px;" id="judgeBox"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">
+            <span>Kalkulasi Skor</span>
+            <span class="text-xs text-muted" style="white-space:nowrap;">Ambang ≥ 90</span>
+          </div>
+          <div class="muted-surface" style="padding: 11px 12px;" id="scoreCard"></div>
+        </div>
+      </div>
+
+      <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border, #D8E2E0);">
+        <div class="section-title">
+          <span>Checklist Aturan Deterministik (Profil UC001-v1 • Ref. PerBPJS 7/2018)</span>
+          <button class="btn btn-sm" id="togglePassBtn" onclick="togglePassedRules()">Tampilkan aturan lolos</button>
+        </div>
+        <table class="rule-table" id="ruleTable"></table>
+      </div>
+    </div>
+
+    <!-- TAB 2: BUKTI DOKUMEN -->
+    <div id="view-bukti" class="hidden" style="margin-top: 12px;">
+      <div class="evidence-topbar">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <button id="backToFindingBtn" class="btn btn-sm hidden" onclick="returnToSummary()">
+            ← Kembali ke temuan
+          </button>
+          <span class="text-sm fw-600" id="evidenceContextTitle">Pilih dokumen untuk memeriksa bukti sumber</span>
+        </div>
+        <div style="display:flex; gap:6px; align-items:center;">
+          <span class="pill pill-info" id="compareModeBadge">Mode: Halaman Tunggal</span>
+        </div>
+      </div>
+
+      <div class="doc-rail-strip" id="docRail"></div>
+
+      <div class="evidence-split">
+        <div class="doc-stage" id="docViewer"></div>
+        <div>
+          <div class="subtabs">
+            <button class="subtab-btn active" data-sub="fields" onclick="switchInspector('fields')">Field terstruktur</button>
+            <button class="subtab-btn" data-sub="ocr" onclick="switchInspector('ocr')">Teks OCR</button>
+            <button class="subtab-btn" data-sub="json" onclick="switchInspector('json')">JSON</button>
+          </div>
+          <div id="inspectorBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: RIWAYAT & AUDIT -->
+    <div id="view-riwayat" class="hidden" style="margin-top: 12px;">
+      <div class="audit-grid">
+        <div>
+          <div class="section-title"><span>Metadata Eksekusi &amp; Provenance</span></div>
+          <div class="muted-surface" style="padding: 11px 12px;" id="auditMeta"></div>
+        </div>
+        <div>
+          <div class="section-title"><span>Keputusan Verifikator (Human-in-the-Loop)</span></div>
+          <div class="muted-surface" style="padding: 11px 12px;">
+            <div class="text-xs text-muted" style="margin-bottom:8px;">
+              Rekomendasi awal mesin selalu disimpan dan tidak ditimpa saat verifikator mencatat keputusan akhir.
+            </div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <div>
+                <label class="text-xs fw-600" style="display:block; margin-bottom:3px;">Keputusan Akhir Verifikator</label>
+                <select id="revDecision">
+                  <option value="Sesuai rekomendasi AI">Sesuai rekomendasi AI</option>
+                  <option value="Minta kelengkapan ke RS">Minta kelengkapan ke RS (Pending)</option>
+                  <option value="Eskalasi Tim Antifraud">Eskalasi Tim Antifraud</option>
+                  <option value="Override: Setujui bersyarat">Override: Setujui bersyarat</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-xs fw-600" style="display:block; margin-bottom:3px;">Catatan &amp; Sitasi Bukti</label>
+                <textarea id="revNote" rows="2" placeholder="Contoh: Diverifikasi pada DOC-03 hal. 1, diagnosis akhir memang kosong."></textarea>
+              </div>
+              <button class="btn btn-primary btn-sm" onclick="saveReviewerAction()">Simpan Keputusan Verifikator</button>
+            </div>
+            <div id="auditLog" style="margin-top:10px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. DESIGN SYSTEM TARGET STRIP FOR OPUS HANDOFF -->
+  <div class="box-tight palette-strip">
+    <span class="fw-600 text-muted">Target Palet Institusional BPJS (Implementasi Opus):</span>
+    <div class="swatches">
+      <span class="swatch"><span class="swatch-box" style="background:#F5F8F7"></span>#F5F8F7 Canvas</span>
+      <span class="swatch"><span class="swatch-box" style="background:#17324D"></span>#17324D Navy</span>
+      <span class="swatch"><span class="swatch-box" style="background:#145680"></span>#145680 Link/Nav</span>
+      <span class="swatch"><span class="swatch-box" style="background:#146746"></span>#146746 Approved</span>
+      <span class="swatch"><span class="swatch-box" style="background:#805000"></span>#805000 Data Kurang</span>
+      <span class="swatch"><span class="swatch-box" style="background:#9B303B"></span>#9B303B Antifraud</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const SCENARIOS = {
+  s1: {
+    id: 's1',
+    short: '1 · Berkas lengkap',
+    tag: 'APPROVED',
+    dotClass: 'dot-success',
+    verdictClass: 'verdict-approved',
+    verdictIcon: '✓',
+    verdictTitle: 'APPROVED — Lolos Verifikasi Dokumen Simulasi',
+    verdictReason: 'Seluruh 8 dokumen inti lengkap, nominal billing cocok (Rp7.850.000), dan tidak ada indikasi duplikasi.',
+    ctaText: 'Lihat bukti rekonsiliasi Rp7.850.000',
+    ctaDoc: 'DOC-09',
+    ctaField: 'Nominal',
+    ctaCompare: 'billing_match',
+    origin: 'Langsung (SSE) • 4,8 dtk',
+    stages: [
+      { n:1, name:'Baca dokumen', status:'done', detail:'8/8 PDF native • 100% terbaca', time:'0,9 dtk' },
+      { n:2, name:'Petakan data', status:'done', detail:'8 jenis dokumen • 96 field valid', time:'1,6 dtk' },
+      { n:3, name:'Verifikasi', status:'done', detail:'Aturan & AI selesai', time:'2,0 dtk', det:'12/12 lolos', ai:'Selaras' },
+      { n:4, name:'Hasil', status:'done', detail:'Skor 100/100 • APPROVED', time:'0,3 dtk' }
+    ],
+    scores: {
+      total: 100,
+      readability: { earned: 20, max: 20, note: '32/32 area sumber terbaca' },
+      completeness: { earned: 40, max: 40, note: '32/32 field wajib terisi' },
+      rules: { earned: 40, max: 40, note: '12/12 aturan lolos' },
+      fraudFlag: { label: 'Bersih (0 eskalasi)', tone: 'pill-success' },
+      judgeFlag: { label: 'Selaras', tone: 'pill-success' }
+    },
+    findings: [
+      {
+        sev: 'pass',
+        badge: 'Valid',
+        badgeTone: 'pill-success',
+        title: 'Rekonsiliasi Finansial & Klinis Cocok Penuh',
+        desc: 'Total Billing RS DOC-08 sama persis dengan Kuitansi DOC-09 (Rp7.850.000), dan Nota Lab DOC-10 (Rp350.000) cocok dengan baris laboratorium pada DOC-08.',
+        docId: 'DOC-09',
+        fieldKey: 'Nominal',
+        compare: 'billing_match',
+        linkText: 'Bandingkan DOC-08 & DOC-09 →'
+      },
+      {
+        sev: 'pass',
+        badge: 'Catatan Konteks',
+        badgeTone: 'pill-info',
+        title: 'Penanda Data Sintetis Tetap Dipertahankan',
+        desc: 'No. kartu tercatat "UJI-JKN-0001 (tidak aktif)" dan Tarif Klaim INA-CBG "TIDAK DIHITUNG" sesuai batas dataset simulasi UC-001.',
+        docId: 'DOC-12',
+        fieldKey: 'Tarif klaim',
+        compare: null,
+        linkText: 'Lihat DOC-12 E-Klaim →'
+      }
+    ],
+    judge: {
+      status: 'Selaras',
+      tone: 'pill-success',
+      text: 'Diagnosis akhir Pneumonia unspecified (J18.9) pada Resume Medis (DOC-03) dan E-Klaim (DOC-12) didukung oleh hasil leukositosis 12.500 /uL pada DOC-05 serta opasitas basal kanan pada Foto Toraks DOC-06. Tidak ditemukan anomali duplikasi atau konflik nominal.',
+      citations: [
+        { label: 'DOC-03 Diagnosis', docId: 'DOC-03', fieldKey: 'Diagnosis akhir utama' },
+        { label: 'DOC-06 Radiologi', docId: 'DOC-06', fieldKey: 'Kesimpulan' },
+        { label: 'DOC-09 Rp7.850.000', docId: 'DOC-09', fieldKey: 'Nominal' }
+      ]
+    },
+    rules: [
+      { group:'Kelengkapan', code:'PerBPJS 7/2018 Ps. 20a', name:'No. SEP & identitas peserta pada DOC-01', status:'Lolos', tone:'pill-success', docId:'DOC-01' },
+      { group:'Kelengkapan', code:'PerBPJS 7/2018 Ps. 20b', name:'Diagnosis akhir utama terisi pada Resume Medis DOC-03', status:'Lolos', tone:'pill-success', docId:'DOC-03' },
+      { group:'Identitas', code:'RULE-ID-01', name:'Sinkronisasi Nama, No. RM, & No. SEP di 8 dokumen inti', status:'Lolos', tone:'pill-success', docId:'DOC-12' },
+      { group:'Finansial', code:'RULE-FIN-01', name:'Total Billing DOC-08 = Kuitansi DOC-09 (Rp7.850.000)', status:'Lolos', tone:'pill-success', docId:'DOC-09', compare:'billing_match' },
+      { group:'Antifraud', code:'RULE-AF-01', name:'Pemeriksaan duplikasi hash & nomor kuitansi', status:'Lolos', tone:'pill-success', docId:'DOC-09' }
+    ],
+    docs: [
+      {
+        id:'DOC-01', name:'DOC-01 • SEP', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-01_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'No. SEP', v:'UJI-SEP-0001', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Nama pasien', v:'Rizky Aditya Pratama', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'No. kartu', v:'UJI-JKN-0001 (tidak aktif)', status:'Valid', tone:'pill-info', conf:'99%' },
+          { k:'Diagnosis awal', v:'Pneumonia - J18.9', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      },
+      {
+        id:'DOC-03', name:'DOC-03 • Resume Medis', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-03_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'Nama pasien', v:'Rizky Aditya Pratama', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Masuk / Keluar', v:'23/11/2026 – 27/11/2026', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Diagnosis akhir utama', v:'Pneumonia unspecified - J18.9', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Penunjang', v:'Leukosit 12.500 /uL; Foto toraks: opasitas basal kanan', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      },
+      {
+        id:'DOC-06', name:'DOC-06 • Radiologi', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-06_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'Pemeriksaan', v:'Foto Toraks PA', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Kesimpulan', v:'Opasitas basal kanan sesuai pneumonia', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      },
+      {
+        id:'DOC-08', name:'DOC-08 • Rincian Billing', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-08_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'No. billing', v:'UJI-BIL-001', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Komponen Lab', v:'Rp350.000', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Total billing RS', v:'Rp7.850.000', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      },
+      {
+        id:'DOC-09', name:'DOC-09 • Kuitansi', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-09_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'Nomor', v:'UJI-KWT-0001', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Tanggal', v:'27/11/2026', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Nominal', v:'Rp7.850.000', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      },
+      {
+        id:'DOC-12', name:'DOC-12 • E-Klaim', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-12_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'No. SEP', v:'UJI-SEP-0001', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Diagnosis utama', v:'J18.9 - Pneumonia unspecified', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Billing sumber', v:'Rp7.850.000', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Tarif klaim', v:'TIDAK DIHITUNG (simulasi)', status:'Valid', tone:'pill-info', conf:'99%' }
+        ]
+      }
+    ],
+    audit: { runId:'RUN-UC001-01A', sha:'8f2d4a...c91e', model:'MiniMax-M2.5 + RapidOCR', elapsed:'4,8 dtk', rec:'APPROVED (100/100)' }
+  },
+
+  s2: {
+    id: 's2',
+    short: '2 · Bukti wajib kurang',
+    tag: 'DATA KURANG',
+    dotClass: 'dot-warning',
+    verdictClass: 'verdict-incomplete',
+    verdictIcon: '▲',
+    verdictTitle: 'DATA KURANG — Perlu Kelengkapan Berkas',
+    verdictReason: 'Diagnosis akhir utama pada Resume Medis (DOC-03) kosong dan tanggal Kuitansi (DOC-09) tertutup.',
+    ctaText: 'Lihat bagian yang kosong',
+    ctaDoc: 'DOC-03',
+    ctaField: 'Diagnosis akhir utama',
+    ctaCompare: 'diag_missing',
+    origin: 'Langsung (SSE) • 6,2 dtk',
+    stages: [
+      { n:1, name:'Baca dokumen', status:'done', detail:'8 PDF (2 scan anomali) • 180 DPI', time:'1,5 dtk' },
+      { n:2, name:'Petakan data', status:'done', detail:'94 valid • 1 kosong • 1 tertutup', time:'2,1 dtk' },
+      { n:3, name:'Verifikasi', status:'done', detail:'2 penghalang ditemukan', time:'2,3 dtk', det:'9/12 lolos • 2 gagal', ai:'Bukti tidak cukup' },
+      { n:4, name:'Hasil', status:'done', detail:'Skor 78/100 • DATA KURANG', time:'0,3 dtk' }
+    ],
+    scores: {
+      total: 78,
+      readability: { earned: 19, max: 20, note: '31/32 area terbaca (1 tertutup)' },
+      completeness: { earned: 31, max: 40, note: '25/32 slot bukti wajib terisi' },
+      rules: { earned: 28, max: 40, note: '9/12 lolos • 2 gagal • 1 belum pasti' },
+      fraudFlag: { label: 'Bersih (0 eskalasi)', tone: 'pill-success' },
+      judgeFlag: { label: 'Bukti tidak cukup', tone: 'pill-warning' }
+    },
+    findings: [
+      {
+        sev: 'warn',
+        badge: 'Kosong • Penghalang',
+        badgeTone: 'pill-warning',
+        title: 'Diagnosis akhir utama pada Resume Medis (DOC-03) belum terisi',
+        desc: 'E-Klaim (DOC-12) mencantumkan J18.9, namun kotak diagnosis akhir pada sumber klinis DOC-03 kosong. Sistem menolak mengisi otomatis (anti-halusinasi).',
+        docId: 'DOC-03',
+        fieldKey: 'Diagnosis akhir utama',
+        compare: 'diag_missing',
+        linkText: 'Bandingkan DOC-03 kosong vs DOC-12 J18.9 →'
+      },
+      {
+        sev: 'warn',
+        badge: 'Tertutup • Penghalang',
+        badgeTone: 'pill-warning',
+        title: 'Tanggal transaksi pada Kuitansi (DOC-09) tertutup / tidak terlihat',
+        desc: 'Area tanggal pada T056_DOC-09_tanggal_tertutup.pdf tertutup kotak gelap sehingga kronologi pembayaran tidak dapat diverifikasi.',
+        docId: 'DOC-09',
+        fieldKey: 'Tanggal',
+        compare: null,
+        linkText: 'Lihat area tertutup pada DOC-09 →'
+      }
+    ],
+    judge: {
+      status: 'Bukti tidak cukup',
+      tone: 'pill-warning',
+      text: 'Data penunjang (Lab & Radiologi) dan luaran E-Klaim konsisten mengarah ke Pneumonia (J18.9), tetapi Resume Medis (DOC-03) tidak memiliki diagnosis akhir tertulis dan Kuitansi (DOC-09) tidak menampilkan tanggal transaksi. Aksi disarankan: Minta Resume Medis lengkap dan kuitansi dengan tanggal terbaca dari RS Nusa Arunika.',
+      citations: [
+        { label: 'DOC-03 Kotak Kosong', docId: 'DOC-03', fieldKey: 'Diagnosis akhir utama', compare: 'diag_missing' },
+        { label: 'DOC-12 J18.9', docId: 'DOC-12', fieldKey: 'Diagnosis utama', compare: 'diag_missing' },
+        { label: 'DOC-09 Tgl Tertutup', docId: 'DOC-09', fieldKey: 'Tanggal' }
+      ]
+    },
+    rules: [
+      { group:'Kelengkapan', code:'PerBPJS 7/2018 Ps. 20b', name:'Diagnosis akhir utama wajib terisi pada Resume Medis DOC-03', status:'Kosong', tone:'pill-warning', docId:'DOC-03', compare:'diag_missing' },
+      { group:'Kronologi', code:'RULE-DATE-02', name:'Tanggal kuitansi DOC-09 terbaca & sesuai periode rawat (23–27 Nov)', status:'Tertutup', tone:'pill-warning', docId:'DOC-09' },
+      { group:'Klinis', code:'RULE-CLIN-01', name:'Kecocokan diagnosis DOC-03 dengan kode ICD-10 DOC-12', status:'Belum pasti', tone:'pill-warning', docId:'DOC-03', compare:'diag_missing' },
+      { group:'Finansial', code:'RULE-FIN-01', name:'Total Billing DOC-08 = Kuitansi DOC-09 (Rp7.850.000)', status:'Lolos', tone:'pill-success', docId:'DOC-09' },
+      { group:'Identitas', code:'RULE-ID-01', name:'Sinkronisasi Nama, No. RM, & No. SEP lintas dokumen', status:'Lolos', tone:'pill-success', docId:'DOC-01' },
+      { group:'Antifraud', code:'RULE-AF-01', name:'Pemeriksaan duplikasi hash & nomor kuitansi', status:'Lolos', tone:'pill-success', docId:'DOC-09' }
+    ],
+    docs: [
+      {
+        id:'DOC-03', name:'DOC-03 • Resume Medis', review:true, badge:'Kosong', tone:'pill-warning',
+        file:'T060_DOC-03_diagnosis_kosong.pdf', page:'Hal. 1', method:'RapidOCR (180 DPI)',
+        fields:[
+          { k:'Nama pasien', v:'Rizky Aditya Pratama', status:'Valid', tone:'pill-success', conf:'98%' },
+          { k:'No. SEP', v:'UJI-SEP-0001', status:'Valid', tone:'pill-success', conf:'98%' },
+          { k:'Diagnosis awal', v:'Pneumonia', status:'Valid', tone:'pill-success', conf:'96%' },
+          { k:'Diagnosis akhir utama', v:null, emptyMsg:'(Kosong pada halaman sumber — tidak ditebak)', status:'Kosong', tone:'pill-warning', conf:'Area terbaca 97%' }
+        ]
+      },
+      {
+        id:'DOC-09', name:'DOC-09 • Kuitansi', review:true, badge:'Tertutup', tone:'pill-warning',
+        file:'T056_DOC-09_tanggal_tertutup.pdf', page:'Hal. 1', method:'RapidOCR (180 DPI)',
+        fields:[
+          { k:'Nomor', v:'UJI-KWT-0001', status:'Valid', tone:'pill-success', conf:'97%' },
+          { k:'Tanggal', v:null, emptyMsg:'(Tertutup blok hitam pada area nilai)', status:'Tertutup', tone:'pill-warning', conf:'Area teroklusi' },
+          { k:'Nominal', v:'Rp7.850.000', status:'Valid', tone:'pill-success', conf:'98%' }
+        ]
+      },
+      {
+        id:'DOC-12', name:'DOC-12 • E-Klaim', review:false, badge:'Pembanding', tone:'pill-info',
+        file:'DOC-12_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'No. SEP', v:'UJI-SEP-0001', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Diagnosis utama', v:'J18.9 - Pneumonia unspecified', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Billing sumber', v:'Rp7.850.000', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      },
+      {
+        id:'DOC-01', name:'DOC-01 • SEP', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-01_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'No. SEP', v:'UJI-SEP-0001', status:'Valid', tone:'pill-success', conf:'99%' },
+          { k:'Nama pasien', v:'Rizky Aditya Pratama', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      }
+    ],
+    audit: { runId:'RUN-UC001-02B', sha:'4e1c9b...73a0', model:'MiniMax-M2.5 + RapidOCR', elapsed:'6,2 dtk', rec:'DATA KURANG (78/100)' }
+  },
+
+  s3: {
+    id: 's3',
+    short: '3 · Kuitansi berulang',
+    tag: 'INDIKASI FRAUD',
+    dotClass: 'dot-danger',
+    verdictClass: 'verdict-fraud',
+    verdictIcon: '!',
+    verdictTitle: 'INDIKASI FRAUD — Eskalasi Tinjauan Antifraud',
+    verdictReason: 'Lampiran kuitansi UJI-KWT-0001 muncul identik pada halaman 1 dan 3 (T076), disertai No. SEP tertutup pada DOC-01.',
+    ctaText: 'Bandingkan kuitansi duplikat (Hal. 1 vs 3)',
+    ctaDoc: 'T076',
+    ctaField: 'Nomor',
+    ctaCompare: 'dup_receipt',
+    origin: 'Langsung (SSE) • 7,1 dtk',
+    stages: [
+      { n:1, name:'Baca dokumen', status:'done', detail:'T076 (3 hal.) + T061 + 6 master', time:'1,9 dtk' },
+      { n:2, name:'Petakan data', status:'done', detail:'Hash gambar identik Hal. 1 & 3', time:'2,2 dtk' },
+      { n:3, name:'Verifikasi', status:'done', detail:'Hard-gate antifraud terpicu', time:'2,6 dtk', det:'1 duplikat + 1 tertutup', ai:'Perlu tinjauan' },
+      { n:4, name:'Hasil', status:'done', detail:'Hard Gate • INDIKASI FRAUD', time:'0,4 dtk' }
+    ],
+    scores: {
+      total: 81,
+      readability: { earned: 18, max: 20, note: '30/32 area terbaca (SEP tertutup)' },
+      completeness: { earned: 36, max: 40, note: '29/32 slot bukti wajib terisi' },
+      rules: { earned: 27, max: 40, note: '8/12 lolos • 1 FRAUD GATE • 1 gagal' },
+      fraudFlag: { label: 'ESKALASI ANTIFRAUD', tone: 'pill-danger' },
+      judgeFlag: { label: 'Perlu tinjauan', tone: 'pill-danger' }
+    },
+    findings: [
+      {
+        sev: 'fraud',
+        badge: 'Hard Gate • Duplikat',
+        badgeTone: 'pill-danger',
+        title: 'Kuitansi UJI-KWT-0001 (Rp7.850.000) terlampir ganda secara identik',
+        desc: 'Halaman 1 dan halaman 3 pada T076_paket_duplikat.pdf memiliki image hash SHA-256 yang sama persis. Total billing RS tetap ditampilkan Rp7.850.000 (tidak digandakan).',
+        docId: 'T076',
+        fieldKey: 'Nomor',
+        compare: 'dup_receipt',
+        linkText: 'Bandingkan T076 Hal. 1 vs Hal. 3 →'
+      },
+      {
+        sev: 'warn',
+        badge: 'Tertutup • Paralel',
+        badgeTone: 'pill-warning',
+        title: 'Nomor SEP pada DOC-01 tertutup / teroklusi',
+        desc: 'T061_DOC-01_nomor_sep_tertutup.pdf menyembunyikan nilai No. SEP utama; temuan kelengkapan tetap tercatat paralel bersama eskalasi antifraud.',
+        docId: 'DOC-01',
+        fieldKey: 'No. SEP',
+        compare: null,
+        linkText: 'Lihat No. SEP tertutup di DOC-01 →'
+      }
+    ],
+    judge: {
+      status: 'Perlu tinjauan',
+      tone: 'pill-danger',
+      text: 'Terdeteksi lampiran kuitansi berulang identik (UJI-KWT-0001 pada T076 hal. 1 dan 3; hal. 2 adalah Nota Lab Rp350.000). Pengulangan lampiran membuktikan duplikasi berkas dalam paket; untuk memastikan penagihan ganda diperlukan klarifikasi tim antifraud. Selain itu, No. SEP pada DOC-01 tertutup sehingga perlu verifikasi dokumen asli.',
+      citations: [
+        { label: 'T076 Hal. 1 vs Hal. 3', docId: 'T076', fieldKey: 'Nomor', compare: 'dup_receipt' },
+        { label: 'DOC-01 SEP Tertutup', docId: 'DOC-01', fieldKey: 'No. SEP' }
+      ]
+    },
+    rules: [
+      { group:'Antifraud', code:'RULE-AF-01 (HARD GATE)', name:'Deteksi kuitansi berulang (image hash & nomor UJI-KWT-0001 identik)', status:'Eskalasi', tone:'pill-danger', docId:'T076', compare:'dup_receipt' },
+      { group:'Kelengkapan', code:'PerBPJS 7/2018 Ps. 20a', name:'Nomor SEP terbaca jelas pada DOC-01', status:'Tertutup', tone:'pill-warning', docId:'DOC-01' },
+      { group:'Finansial', code:'RULE-FIN-02', name:'Deduplikasi total billing RS (tetap Rp7.850.000, tidak dobel)', status:'Terjaga', tone:'pill-info', docId:'T076', compare:'dup_receipt' },
+      { group:'Kelengkapan', code:'PerBPJS 7/2018 Ps. 20b', name:'Diagnosis akhir utama J18.9 pada Resume Medis DOC-03', status:'Lolos', tone:'pill-success', docId:'DOC-03' }
+    ],
+    docs: [
+      {
+        id:'T076', name:'T076 • Paket Kuitansi (3 Hal.)', review:true, badge:'Duplikat', tone:'pill-danger',
+        file:'T076_paket_duplikat.pdf', page:'Hal. 1 & 3', method:'RapidOCR + Image Hash',
+        fields:[
+          { k:'Nomor', v:'UJI-KWT-0001 (Hal. 1 & Hal. 3 IDENTIK)', status:'Tidak cocok', tone:'pill-danger', conf:'Hash 100% sama' },
+          { k:'Nominal', v:'Rp7.850.000 (tidak digandakan)', status:'Perlu tinjauan', tone:'pill-danger', conf:'99%' },
+          { k:'Halaman 2', v:'Nota Lab UJI-NOTA-001 • Rp350.000', status:'Valid', tone:'pill-success', conf:'98%' }
+        ]
+      },
+      {
+        id:'DOC-01', name:'DOC-01 • SEP', review:true, badge:'Tertutup', tone:'pill-warning',
+        file:'T061_DOC-01_nomor_sep_tertutup.pdf', page:'Hal. 1', method:'RapidOCR (180 DPI)',
+        fields:[
+          { k:'No. SEP', v:null, emptyMsg:'(Tertutup blok gelap pada area No. SEP)', status:'Tertutup', tone:'pill-warning', conf:'Area teroklusi' },
+          { k:'Nama pasien', v:'Rizky Aditya Pratama', status:'Valid', tone:'pill-success', conf:'97%' }
+        ]
+      },
+      {
+        id:'DOC-03', name:'DOC-03 • Resume Medis', review:false, badge:'Valid', tone:'pill-success',
+        file:'DOC-03_Master_A.pdf', page:'Hal. 1', method:'PyMuPDF Native',
+        fields:[
+          { k:'Diagnosis akhir utama', v:'Pneumonia unspecified - J18.9', status:'Valid', tone:'pill-success', conf:'99%' }
+        ]
+      }
+    ],
+    audit: { runId:'RUN-UC001-03C', sha:'9b7a2f...d411', model:'MiniMax-M2.5 + RapidOCR + SHA256', elapsed:'7,1 dtk', rec:'INDIKASI FRAUD (Hard Gate • Skor 81/100)' }
+  },
+
+  s4: {
+    id: 's4',
+    short: '4 · Tulisan tangan & foto',
+    tag: 'DATA KURANG',
+    dotClass: 'dot-warning',
+    verdictClass: 'verdict-incomplete',
+    verdictIcon: '▲',
+    verdictTitle: 'DATA KURANG — Tulisan Tangan & Foto Gelap',
+    verdictReason: 'Nota pelayanan tulisan tangan (M05) tidak bertanggal, dan hasil lab foto kurang cahaya (M08) butuh tinjauan nilai leukosit.',
+    ctaText: 'Lihat hasil VLM tulisan tangan & foto',
+    ctaDoc: 'M05',
+    ctaField: 'Tanggal',
+    ctaCompare: null,
+    origin: 'Langsung (Pixel + VLM) • 11,4 dtk',
+    stages: [
+      { n:1, name:'Baca dokumen', status:'done', detail:'Render pixel + VLM crop (M01/M05/M08)', time:'4,6 dtk' },
+      { n:2, name:'Petakan data', status:'done', detail:'M01 terbaca • M05 tgl kosong • M08 gelap', time:'3,8 dtk' },
+      { n:3, name:'Verifikasi', status:'done', detail:'1 kosong + 1 perlu tinjauan', time:'2,6 dtk', det:'8/12 lolos • 2 peninjauan', ai:'Bukti tidak cukup' },
+      { n:4, name:'Hasil', status:'done', detail:'Skor 71/100 • DATA KURANG', time:'0,4 dtk' }
+    ],
+    scores: {
+      total: 71,
+      readability: { earned: 15, max: 20, note: 'Foto gelap M08 menurunkan keterbacaan' },
+      completeness: { earned: 30, max: 40, note: 'Tanggal Nota M05 kosong' },
+      rules: { earned: 26, max: 40, note: '8/12 lolos • 1 gagal • 3 butuh tinjauan' },
+      fraudFlag: { label: 'Bersih (0 eskalasi)', tone: 'pill-success' },
+      judgeFlag: { label: 'Bukti tidak cukup', tone: 'pill-warning' }
+    },
+    findings: [
+      {
+        sev: 'warn',
+        badge: 'Kosong • Manual',
+        badgeTone: 'pill-warning',
+        title: 'Tanggal pada Nota Pelayanan tulisan tangan (M05) kosong',
+        desc: 'Diproses dari pixel gambar (tanpa membaca embedded text). VLM mengonfirmasi baris tanggal benar-benar tidak diisi.',
+        docId: 'M05',
+        fieldKey: 'Tanggal',
+        compare: null,
+        linkText: 'Lihat crop tulisan tangan M05 →'
+      },
+      {
+        sev: 'warn',
+        badge: 'Tidak terbaca • Low Light',
+        badgeTone: 'pill-warning',
+        title: 'Hasil Laboratorium foto gelap (M08) memiliki confidence rendah pada angka Leukosit',
+        desc: 'Koreksi kontras diterapkan, namun area angka lab masih buram (confidence 54%) — sistem melakukan abstention jujur agar diverifikasi manusia.',
+        docId: 'M08',
+        fieldKey: 'Leukosit',
+        compare: null,
+        linkText: 'Lihat foto low-light M08 →'
+      },
+      {
+        sev: 'pass',
+        badge: 'VLM Berhasil',
+        badgeTone: 'pill-success',
+        title: 'Resume Medis tulisan tangan jelas (M01) berhasil diekstrak',
+        desc: 'VLM crop berhasil membaca diagnosis "Pneumonia unspecified - J18.9" dan identitas pasien dengan confidence 93%.',
+        docId: 'M01',
+        fieldKey: 'Diagnosis akhir utama',
+        compare: null,
+        linkText: 'Lihat hasil ekstraksi M01 →'
+      }
+    ],
+    judge: {
+      status: 'Bukti tidak cukup',
+      tone: 'pill-warning',
+      text: 'Resume Medis tulisan tangan (M01) terbaca jelas dan konsisten dengan J18.9. Namun, Nota Lab tulisan tangan (M05) tidak mencantumkan tanggal pelayanan dan foto Hasil Lab (M08) terlalu gelap untuk memastikan nilai leukosit tanpa risiko salah baca. Disarankan unggah ulang foto M08 yang terang dan lengkapi tanggal M05.',
+      citations: [
+        { label: 'M01 Tulisan Tangan', docId: 'M01', fieldKey: 'Diagnosis akhir utama' },
+        { label: 'M05 Tgl Kosong', docId: 'M05', fieldKey: 'Tanggal' },
+        { label: 'M08 Foto Gelap', docId: 'M08', fieldKey: 'Leukosit' }
+      ]
+    },
+    rules: [
+      { group:'Kelengkapan', code:'RULE-DATE-03', name:'Tanggal pelayanan wajib terisi pada Nota DOC-10 (M05)', status:'Kosong', tone:'pill-warning', docId:'M05' },
+      { group:'Kualitas', code:'RULE-OCR-01', name:'Keterbacaan hasil pemeriksaan lab DOC-05 (M08)', status:'Tidak terbaca', tone:'pill-warning', docId:'M08' },
+      { group:'Kelengkapan', code:'PerBPJS 7/2018 Ps. 20b', name:'Diagnosis akhir terbaca dari Resume Medis tulisan tangan (M01)', status:'Lolos', tone:'pill-success', docId:'M01' },
+      { group:'Finansial', code:'RULE-FIN-01', name:'Total Billing DOC-08 = Kuitansi DOC-09 (Rp7.850.000)', status:'Lolos', tone:'pill-success', docId:'M05' }
+    ],
+    docs: [
+      {
+        id:'M05', name:'M05 • Nota (Tgl Kosong)', review:true, badge:'Kosong', tone:'pill-warning',
+        file:'M05_DOC10_Missing_Date.pdf', page:'Hal. 1 (Pixel)', method:'RapidOCR + VLM Crop', handwritten:true,
+        fields:[
+          { k:'Nomor', v:'UJI-NOTA-001', status:'Valid', tone:'pill-success', conf:'91%' },
+          { k:'Tanggal', v:null, emptyMsg:'(Tidak ditulis pada blanko nota)', status:'Kosong', tone:'pill-warning', conf:'VLM konfirmasi kosong' },
+          { k:'Layanan', v:'Laboratorium', status:'Valid', tone:'pill-success', conf:'90%' },
+          { k:'Jumlah', v:'Rp350.000', status:'Valid', tone:'pill-success', conf:'92%' }
+        ]
+      },
+      {
+        id:'M08', name:'M08 • Lab (Low Light)', review:true, badge:'Tidak terbaca', tone:'pill-warning',
+        file:'M08_DOC05_Low_Light.pdf', page:'Hal. 1 (Pixel)', method:'Contrast Fix + VLM Crop', lowlight:true,
+        fields:[
+          { k:'Nama pasien', v:'Rizky Aditya Pratama', status:'Perlu tinjauan', tone:'pill-warning', conf:'74%' },
+          { k:'Leukosit', v:null, emptyMsg:'(Foto terlalu gelap — abstention, minta foto ulang)', status:'Tidak terbaca', tone:'pill-warning', conf:'54% (< ambang)' },
+          { k:'Hb', v:'13,4 g/dL', status:'Perlu tinjauan', tone:'pill-warning', conf:'78%' }
+        ]
+      },
+      {
+        id:'M01', name:'M01 • Resume (Tulisan Tangan)', review:false, badge:'Valid', tone:'pill-success',
+        file:'M01_DOC03_Handwritten_Clear.pdf', page:'Hal. 1 (Pixel)', method:'VLM Crop (GLM-4.6V)', handwritten:true,
+        fields:[
+          { k:'Nama pasien', v:'Rizky Aditya Pratama', status:'Valid', tone:'pill-success', conf:'94%' },
+          { k:'Diagnosis akhir utama', v:'Pneumonia unspecified - J18.9', status:'Valid', tone:'pill-success', conf:'93%' }
+        ]
+      }
+    ],
+    audit: { runId:'RUN-UC001-04D', sha:'2c8f10...a503', model:'MiniMax-M2.5 + GLM-4.6V + RapidOCR', elapsed:'11,4 dtk', rec:'DATA KURANG (71/100)' }
+  }
+};
+
+let state = {
+  scenarioId: 's2',
+  tab: 'ringkasan',
+  inspectorTab: 'fields',
+  selectedDocId: 'DOC-03',
+  selectedFieldKey: 'Diagnosis akhir utama',
+  compareMode: null,
+  fromFinding: false,
+  showPassedRules: false,
+  running: false,
+  runStep: 4,
+  auditEntries: []
+};
+
+function getScenario() { return SCENARIOS[state.scenarioId]; }
+
+function renderAll() {
+  renderScenarioBar();
+  renderTracer();
+  renderDecisionBanner();
+  renderTabs();
+  renderSummary();
+  renderEvidence();
+  renderAudit();
+}
+
+function renderScenarioBar() {
+  const bar = document.getElementById('scenarioBar');
+  bar.innerHTML = Object.values(SCENARIOS).map(sc => `
+    <button class="scenario-btn ${sc.id === state.scenarioId ? 'active' : ''}" onclick="selectScenario('${sc.id}')">
+      <div class="sc-top">
+        <span style="display:flex;align-items:center;gap:5px;"><span class="dot ${sc.dotClass}"></span>${sc.tag}</span>
+        <span class="mono text-muted">${sc.scores.total}</span>
+      </div>
+      <div class="sc-name">${sc.short}</div>
+    </button>
+  `).join('');
+}
+
+function renderTracer() {
+  const sc = getScenario();
+  const grid = document.getElementById('tracerGrid');
+  grid.innerHTML = sc.stages.map(st => {
+    let cls = 'done';
+    let icon = '✓';
+    let meta = st.detail;
+    let time = st.time;
+    if (state.running) {
+      if (st.n < state.runStep) { cls = 'done'; icon = '✓'; }
+      else if (st.n === state.runStep) { cls = 'running'; icon = '…'; meta = 'Memproses tahap ini...'; time = 'berjalan'; }
+      else { cls = 'pending'; icon = st.n; meta = 'Menunggu tahap sebelumnya'; time = '—'; }
+    }
+    const subrows = st.n === 3 ? `
+      <div class="stage-subrows">
+        <div class="subrow"><span class="text-muted">Aturan</span><span class="fw-600" style="text-align:right;">${state.running && state.runStep < 3 ? '—' : st.det}</span></div>
+        <div class="subrow"><span class="text-muted">AI Judge</span><span class="fw-600" style="text-align:right;">${state.running && state.runStep < 3 ? '—' : st.ai}</span></div>
+      </div>` : '';
+    return `
+      <div class="stage-card ${cls}" onclick="onStageClick(${st.n})" title="Klik untuk melihat artefak tahap ${st.n}">
+        <div class="stage-head">
+          <span style="display:flex;align-items:center;gap:5px;white-space:nowrap;"><span class="stage-num">${icon}</span>${st.name}</span>
+          <span class="mono text-muted" style="font-size:10.5px;white-space:nowrap;">${time}</span>
+        </div>
+        <div class="stage-meta">${meta}</div>
+        ${subrows}
+      </div>`;
+  }).join('');
+}
+
+function renderDecisionBanner() {
+  const sc = getScenario();
+  const el = document.getElementById('decisionBanner');
+  if (state.running) {
+    const msgs = {
+      1: ['Membaca halaman 3 dari 8...', 'Mengekstrak bounding box kata dengan PyMuPDF & memeriksa rotasi / kualitas halaman.'],
+      2: ['Memetakan field ke skema UC-001...', 'LLM mengelompokkan jenis dokumen (DOC-01–DOC-18) dan menautkan koordinat sumber tanpa menebak field kosong.'],
+      3: ['Menjalankan aturan deterministik & Penilaian AI...', 'Mengevaluasi aturan PerBPJS 7/2018, cek duplikasi hash, lalu menyusun penjelasan kontekstual AI.']
+    };
+    const [t, d] = msgs[state.runStep] || msgs[3];
+    el.className = 'decision-banner verdict-running';
+    el.innerHTML = `
+      <div>
+        <div class="verdict-label">⟳ ${t}</div>
+        <div class="verdict-reason">${d}</div>
+      </div>
+      <span class="pill pill-info">SSE Stream Aktif • Tahap ${state.runStep}/4</span>
+    `;
+    return;
+  }
+  el.className = `decision-banner ${sc.verdictClass}`;
+  el.innerHTML = `
+    <div style="flex:1; min-width:240px;">
+      <div class="verdict-label"><span>${sc.verdictIcon}</span><span>${sc.verdictTitle}</span></div>
+      <div class="verdict-reason">${sc.verdictReason}</div>
+    </div>
+    <button class="btn btn-primary" onclick="jumpToEvidence('${sc.ctaDoc}', '${sc.ctaField}', ${sc.ctaCompare ? `'${sc.ctaCompare}'` : 'null'})">
+      ${sc.ctaText} →
+    </button>
+  `;
+}
+
+function renderTabs() {
+  const sc = getScenario();
+  document.getElementById('tabFindingCount').textContent = sc.findings.length;
+  document.getElementById('tabDocCount').textContent = sc.docs.length;
+  document.getElementById('originBadge').textContent = 'Sumber: ' + sc.origin;
+  document.querySelectorAll('.tab-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.tab === state.tab);
+  });
+  ['ringkasan', 'bukti', 'riwayat'].forEach(t => {
+    document.getElementById('view-' + t).classList.toggle('hidden', state.tab !== t);
+  });
+}
+
+function renderSummary() {
+  const sc = getScenario();
+  // Findings
+  document.getElementById('findingsList').innerHTML = sc.findings.map(f => `
+    <div class="finding-card sev-${f.sev}" onclick="jumpToEvidence('${f.docId}', '${f.fieldKey}', ${f.compare ? `'${f.compare}'` : 'null'})">
+      <div class="finding-head">
+        <span class="finding-title">${f.title}</span>
+        <span class="pill ${f.badgeTone}">${f.badge}</span>
+      </div>
+      <div class="finding-desc">${f.desc}</div>
+      <div class="finding-foot">
+        <span class="mono text-muted">${f.docId} • ${f.fieldKey}</span>
+        <span class="evidence-link">${f.linkText}</span>
+      </div>
+    </div>
+  `).join('');
+
+  // Judge
+  const jp = document.getElementById('judgeStatusPill');
+  jp.textContent = sc.judge.status;
+  jp.className = 'pill ' + sc.judge.tone;
+  document.getElementById('judgeBox').innerHTML = `
+    <div style="font-size:12.5px; line-height:1.5;">${sc.judge.text}</div>
+    <div style="display:flex; flex-wrap:wrap; gap:6px; margin-top:8px;">
+      ${sc.judge.citations.map(c => `
+        <button class="btn btn-sm" onclick="jumpToEvidence('${c.docId}', '${c.fieldKey}', ${c.compare ? `'${c.compare}'` : 'null'})">
+          Bukti: ${c.label}
+        </button>
+      `).join('')}
+    </div>
+    <div class="text-xs text-muted" style="margin-top:6px;">
+      Catatan tata kelola: Penilaian AI tidak dapat membatalkan hard-gate aturan deterministik.
+    </div>
+  `;
+
+  // Score Card
+  const s = sc.scores;
+  const barTone = (e, m) => (e / m >= 0.9 ? 'ok' : e / m >= 0.7 ? 'warn' : 'bad');
+  document.getElementById('scoreCard').innerHTML = `
+    <div class="score-header">
+      <div>
+        <span class="score-big">${s.total}</span>
+        <span class="text-muted fw-600">/ 100</span>
+      </div>
+      <span class="pill ${s.total >= 90 && sc.id === 's1' ? 'pill-success' : sc.id === 's3' ? 'pill-danger' : 'pill-warning'}">
+        ${sc.id === 's3' ? 'Tertahan Hard Gate Antifraud' : s.total >= 90 ? 'Memenuhi ambang ≥ 90' : 'Di bawah ambang 90'}
+      </span>
+    </div>
+    ${[
+      ['Keterbacaan Sumber (20)', s.readability],
+      ['Kelengkapan Bukti (40)', s.completeness],
+      ['Kepatuhan Aturan (40)', s.rules]
+    ].map(([lbl, obj]) => `
+      <div class="score-row">
+        <div class="score-row-top">
+          <span class="fw-600">${lbl}</span>
+          <span class="mono fw-700">${obj.earned} / ${obj.max}</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill ${barTone(obj.earned, obj.max)}" style="width:${(obj.earned / obj.max) * 100}%"></div></div>
+        <div class="text-xs text-muted" style="margin-top:2px;">${obj.note}</div>
+      </div>
+    `).join('')}
+    <div class="gate-flags">
+      <div class="gate-box">
+        <span class="k">Bendera Antifraud</span>
+        <span class="v"><span class="pill ${s.fraudFlag.tone}">${s.fraudFlag.label}</span></span>
+      </div>
+      <div class="gate-box">
+        <span class="k">Penilaian AI</span>
+        <span class="v"><span class="pill ${s.judgeFlag.tone}">${s.judgeFlag.label}</span></span>
+      </div>
+    </div>
+  `;
+
+  // Rules table
+  const visibleRules = sc.rules.filter(r => state.showPassedRules || r.status !== 'Lolos');
+  const passedCount = sc.rules.filter(r => r.status === 'Lolos').length;
+  document.getElementById('togglePassBtn').textContent = state.showPassedRules
+    ? `Sembunyikan aturan lolos (${passedCount})`
+    : `Tampilkan aturan lolos (${passedCount})`;
+
+  document.getElementById('ruleTable').innerHTML = (visibleRules.length ? visibleRules : sc.rules).map(r => `
+    <tr class="rule-clickable" onclick="jumpToEvidence('${r.docId}', '', ${r.compare ? `'${r.compare}'` : 'null'})">
+      <td style="width:92px;"><span class="pill">${r.group}</span></td>
+      <td>
+        <div class="fw-600">${r.name}</div>
+        <div class="mono text-muted" style="font-size:11px;">${r.code} • ${r.docId}</div>
+      </td>
+      <td style="text-align:right; width:96px;"><span class="pill ${r.tone}">${r.status}</span></td>
+    </tr>
+  `).join('');
+}
+
+function renderPaperHTML(doc, activeKey, extraTitle) {
+  return `
+    <div class="paper-page ${doc.lowlight ? 'lowlight' : ''}">
+      <div class="paper-hdr">
+        <span class="rs">RS NUSA ARUNIKA</span>
+        <span class="form-no mono">${extraTitle || doc.file}</span>
+      </div>
+      <div class="paper-title">${doc.name}</div>
+      ${doc.fields.map(f => {
+        let hl = '';
+        if (f.k === activeKey) hl = 'hl-active';
+        if (f.status === 'Kosong' || f.status === 'Tertutup' || f.status === 'Tidak terbaca') hl += ' hl-warn';
+        else if (f.status === 'Tidak cocok' || f.status === 'Perlu tinjauan') hl += (f.tone === 'pill-danger' ? ' hl-danger' : ' hl-warn');
+        else if (f.k === activeKey) hl += ' hl-ok';
+        const valDisplay = f.v === null
+          ? (f.status === 'Tertutup' ? '<span class="redacted">████████ TERTUTUP</span>' : `<span class="text-muted" style="font-style:italic;">${f.status === 'Kosong' ? '[ Kotak Kosong ]' : '[ Tidak Terbaca ]'}</span>`)
+          : `<span class="pf-v ${doc.handwritten ? 'handwritten' : ''}">${f.v}</span>`;
+        return `
+          <div class="paper-field ${hl}" onclick="selectField('${doc.id}', '${f.k}')">
+            <span class="pf-k">${f.k}</span>
+            ${valDisplay}
+          </div>`;
+      }).join('')}
+      <div class="paper-watermark">DATA UJI — TIDAK SAH UNTUK KLAIM • ${doc.page}</div>
+    </div>
+  `;
+}
+
+function renderEvidence() {
+  const sc = getScenario();
+  const doc = sc.docs.find(d => d.id === state.selectedDocId) || sc.docs[0];
+  state.selectedDocId = doc.id;
+
+  document.getElementById('backToFindingBtn').classList.toggle('hidden', !state.fromFinding);
+  document.getElementById('evidenceContextTitle').textContent = `${doc.name} (${doc.file})`;
+
+  // Rail
+  document.getElementById('docRail').innerHTML = sc.docs.map(d => `
+    <button class="doc-chip ${d.id === doc.id ? 'active' : ''}" onclick="selectDoc('${d.id}')">
+      <span>${d.name}</span>
+      <span class="pill ${d.tone}" style="padding:1px 6px;">${d.badge}</span>
+    </button>
+  `).join('');
+
+  // Viewer (Single vs Side-by-Side Comparison)
+  const viewer = document.getElementById('docViewer');
+  const badge = document.getElementById('compareModeBadge');
+  if (state.compareMode === 'diag_missing') {
+    const doc3 = sc.docs.find(d => d.id === 'DOC-03');
+    const doc12 = sc.docs.find(d => d.id === 'DOC-12');
+    badge.textContent = 'Perbandingan: DOC-03 Kosong vs DOC-12 J18.9';
+    viewer.innerHTML = `
+      <div class="doc-stage-head">
+        <span class="fw-600">Bukti Berdampingan — Nol Halusinasi</span>
+        <button class="btn btn-sm" onclick="clearCompare()">Tutup perbandingan</button>
+      </div>
+      <div class="compare-grid">
+        ${renderPaperHTML(doc3, 'Diagnosis akhir utama', 'DOC-03 • Sumber Klinis (KOSONG)')}
+        ${renderPaperHTML(doc12, 'Diagnosis utama', 'DOC-12 • E-Klaim (J18.9)')}
+      </div>
+    `;
+  } else if (state.compareMode === 'dup_receipt') {
+    const t076 = sc.docs.find(d => d.id === 'T076');
+    badge.textContent = 'Perbandingan: T076 Hal. 1 vs Hal. 3 (Hash Identik)';
+    viewer.innerHTML = `
+      <div class="doc-stage-head">
+        <span class="fw-600" style="color:var(--destructive,#9B303B);">Image Hash SHA-256 Identik: a94f02...8c1d</span>
+        <button class="btn btn-sm" onclick="clearCompare()">Tutup perbandingan</button>
+      </div>
+      <div class="compare-grid">
+        ${renderPaperHTML({...t076, page:'Hal. 1 (Asli)'}, 'Nomor', 'T076 • Halaman 1')}
+        ${renderPaperHTML({...t076, page:'Hal. 3 (Duplikat)'}, 'Nomor', 'T076 • Halaman 3')}
+      </div>
+    `;
+  } else if (state.compareMode === 'billing_match') {
+    const doc8 = sc.docs.find(d => d.id === 'DOC-08');
+    const doc9 = sc.docs.find(d => d.id === 'DOC-09');
+    badge.textContent = 'Perbandingan: Billing DOC-08 vs Kuitansi DOC-09';
+    viewer.innerHTML = `
+      <div class="doc-stage-head">
+        <span class="fw-600" style="color:var(--success,#146746);">Rekonsiliasi Cocok: Rp7.850.000 = Rp7.850.000</span>
+        <button class="btn btn-sm" onclick="clearCompare()">Tutup perbandingan</button>
+      </div>
+      <div class="compare-grid">
+        ${renderPaperHTML(doc8, 'Total billing RS', 'DOC-08 • Rincian Billing')}
+        ${renderPaperHTML(doc9, 'Nominal', 'DOC-09 • Kuitansi')}
+      </div>
+    `;
+  } else {
+    badge.textContent = `Mode: Halaman Tunggal (${doc.method})`;
+    viewer.innerHTML = `
+      <div class="doc-stage-head">
+        <span>${doc.file} • ${doc.page}</span>
+        <span class="mono">${doc.method}</span>
+      </div>
+      ${renderPaperHTML(doc, state.selectedFieldKey)}
+    `;
+  }
+
+  // Inspector subtabs
+  document.querySelectorAll('.subtab-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.sub === state.inspectorTab);
+  });
+  const body = document.getElementById('inspectorBody');
+  if (state.inspectorTab === 'fields') {
+    body.innerHTML = doc.fields.map(f => `
+      <div class="field-row ${f.k === state.selectedFieldKey ? 'selected' : ''}" onclick="selectField('${doc.id}', '${f.k}')">
+        <div class="field-row-top">
+          <span class="fw-600">${f.k}</span>
+          <span class="pill ${f.tone}">${f.status}</span>
+        </div>
+        <div class="field-row-val">${f.v !== null ? f.v : `<span class="text-muted">${f.emptyMsg}</span>`}</div>
+        <div class="field-row-meta mono">${doc.page} • ${doc.method} • ${f.conf}</div>
+      </div>
+    `).join('');
+  } else if (state.inspectorTab === 'ocr') {
+    const rawLines = [
+      `[METHOD] ${doc.method}`,
+      `[FILE]   ${doc.file} (${doc.page})`,
+      `------------------------------------`,
+      `RS NUSA ARUNIKA`,
+      doc.name.toUpperCase(),
+      ...doc.fields.map(f => `${f.k}: ${f.v === null ? '<TIDAK ADA TEKS / TEROKLUSI>' : f.v}`),
+      `DATA UJI - TIDAK SAH UNTUK KLAIM`
+    ].join('\n');
+    body.innerHTML = `<pre class="code-block">${rawLines}</pre>`;
+  } else {
+    const structured = {
+      document_id: doc.id,
+      source_file: doc.file,
+      extraction_method: doc.method,
+      fields: doc.fields.map((f, idx) => ({
+        key: f.k,
+        raw_value: f.v,
+        status: f.status,
+        page_id: doc.page,
+        bbox: [48, 120 + idx * 34, 510, 146 + idx * 34],
+        evidence_id: `ev_${doc.id.toLowerCase()}_${idx + 1}`,
+        confidence: f.conf
+      }))
+    };
+    body.innerHTML = `<pre class="code-block">${JSON.stringify(structured, null, 2)}</pre>`;
+  }
+}
+
+function renderAudit() {
+  const sc = getScenario();
+  const a = sc.audit;
+  document.getElementById('auditMeta').innerHTML = `
+    <div class="kv-list">
+      <div class="kv-item"><span class="text-muted">Run ID</span><span class="mono fw-600">${a.runId}</span></div>
+      <div class="kv-item"><span class="text-muted">Profil Aturan</span><span class="mono fw-600">UC001-v1</span></div>
+      <div class="kv-item"><span class="text-muted">Input SHA-256</span><span class="mono">${a.sha}</span></div>
+      <div class="kv-item"><span class="text-muted">Pipeline Model</span><span class="mono">${a.model}</span></div>
+      <div class="kv-item"><span class="text-muted">Total Durasi</span><span class="fw-600">${a.elapsed}</span></div>
+      <div class="kv-item"><span class="text-muted">Rekomendasi Awal AI</span><span class="fw-700">${a.rec}</span></div>
+      <div class="kv-item"><span class="text-muted">Asal Eksekusi</span><span class="pill pill-info">Langsung</span></div>
+    </div>
+  `;
+  const log = document.getElementById('auditLog');
+  const entries = state.auditEntries.filter(e => e.scenarioId === sc.id);
+  log.innerHTML = entries.length ? entries.map(e => `
+    <div class="box-tight" style="margin-top:6px; font-size:12px;">
+      <div style="display:flex; justify-content:space-between;">
+        <strong>${e.decision}</strong>
+        <span class="mono text-muted">${e.time}</span>
+      </div>
+      <div class="text-muted" style="margin-top:2px;">${e.note}</div>
+      <div class="text-xs text-muted" style="margin-top:3px;">Rekomendasi AI tersimpan: <strong>${a.rec}</strong></div>
+    </div>
+  `).join('') : '<div class="text-xs text-muted">Belum ada catatan keputusan verifikator pada sesi ini.</div>';
+}
+
+function selectScenario(id) {
+  state.scenarioId = id;
+  state.tab = 'ringkasan';
+  state.compareMode = null;
+  state.fromFinding = false;
+  state.running = false;
+  state.runStep = 4;
+  const sc = getScenario();
+  state.selectedDocId = sc.docs[0].id;
+  state.selectedFieldKey = sc.docs[0].fields[0].k;
+  renderAll();
+}
+
+function switchTab(t) {
+  state.tab = t;
+  if (t !== 'bukti') state.fromFinding = false;
+  renderAll();
+}
+
+function onStageClick(n) {
+  if (state.running) return;
+  if (n === 1) { state.tab = 'bukti'; state.inspectorTab = 'ocr'; state.compareMode = null; }
+  else if (n === 2) { state.tab = 'bukti'; state.inspectorTab = 'fields'; state.compareMode = null; }
+  else { state.tab = 'ringkasan'; }
+  renderAll();
+}
+
+function jumpToEvidence(docId, fieldKey, compareMode) {
+  state.tab = 'bukti';
+  state.inspectorTab = 'fields';
+  state.selectedDocId = docId;
+  if (fieldKey) state.selectedFieldKey = fieldKey;
+  state.compareMode = compareMode || null;
+  state.fromFinding = true;
+  renderAll();
+}
+
+function returnToSummary() {
+  state.tab = 'ringkasan';
+  state.fromFinding = false;
+  renderAll();
+}
+
+function selectDoc(docId) {
+  state.selectedDocId = docId;
+  state.compareMode = null;
+  const sc = getScenario();
+  const doc = sc.docs.find(d => d.id === docId);
+  state.selectedFieldKey = doc && doc.fields[0] ? doc.fields[0].k : '';
+  renderEvidence();
+}
+
+function selectField(docId, key) {
+  state.selectedDocId = docId;
+  state.selectedFieldKey = key;
+  renderEvidence();
+}
+
+function clearCompare() {
+  state.compareMode = null;
+  renderEvidence();
+}
+
+function switchInspector(sub) {
+  state.inspectorTab = sub;
+  renderEvidence();
+}
+
+function togglePassedRules() {
+  state.showPassedRules = !state.showPassedRules;
+  renderSummary();
+}
+
+function simulateRun() {
+  if (state.running) return;
+  state.running = true;
+  state.runStep = 1;
+  state.tab = 'ringkasan';
+  renderAll();
+  setTimeout(() => { state.runStep = 2; renderTracer(); renderDecisionBanner(); }, 650);
+  setTimeout(() => { state.runStep = 3; renderTracer(); renderDecisionBanner(); }, 1350);
+  setTimeout(() => { state.running = false; state.runStep = 4; renderAll(); }, 2150);
+}
+
+function saveReviewerAction() {
+  const decision = document.getElementById('revDecision').value;
+  const note = document.getElementById('revNote').value.trim() || 'Diverifikasi sesuai bukti halaman sumber.';
+  const now = new Date();
+  const time = now.toTimeString().slice(0, 8);
+  state.auditEntries.unshift({ scenarioId: state.scenarioId, decision, note, time });
+  document.getElementById('revNote').value = '';
+  renderAudit();
+}
+
+renderAll();
+</script>
+</body>
+</html>

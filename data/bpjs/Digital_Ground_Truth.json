@@ -1,0 +1,2060 @@
+{
+  "T001_DOC-01_scan_normal.pdf": {
+    "source": "DOC-01_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 01\n                             SURAT ELIGIBILITAS PESERTA\n\n\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis awal                Pneumonia - J18.9\n\n Tgl. SEP                        23/11/2026                                          No. registrasi                  UJI-REG-0001\n\n Nama pasien                    Rizky Aditya Pratama                                   Peserta                         Tidak tercatat\n\n No. RM                       UJI-RM-0001                                             Jenis rawat                   Rawat inap\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                                 Jenis kunjungan                  Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                                             Poli perujuk                      Tidak ditetapkan\n\n Tanggal lahir                     Tidak ditetapkan                                       Kelas hak                        Tidak ditetapkan\n\n No. telepon                      Tidak ditetapkan                                       Kelas rawat                      Tidak ditetapkan\n\n Sub/spesialis                     Penyakit dalam                                      Penjamin                   JKN\n\n Dokter                                                dr. Arief Mahendra, Sp.PD                                      Catatan                        Episode UC-001\n\n Faskes perujuk                         Klinik Tirta Arunika                                   Pengesahan peserta/keluarga     ________________\n\n No. rujukan                    UJI-RUJ-0001\n\n\n\n\n\nStatus penerbitan: belum terverifikasi.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. SEP": "UJI-SEP-0001",
+      "Tgl. SEP": "23/11/2026",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Tanggal lahir": "Tidak ditetapkan",
+      "No. telepon": "Tidak ditetapkan",
+      "Sub/spesialis": "Penyakit dalam",
+      "Dokter": "dr. Arief Mahendra, Sp.PD",
+      "Faskes perujuk": "Klinik Tirta Arunika",
+      "No. rujukan": "UJI-RUJ-0001",
+      "Diagnosis awal": "Pneumonia - J18.9",
+      "No. registrasi": "UJI-REG-0001",
+      "Peserta": "Tidak tercatat",
+      "Jenis rawat": "Rawat inap",
+      "Jenis kunjungan": "Tidak ditetapkan",
+      "Poli perujuk": "Tidak ditetapkan",
+      "Kelas hak": "Tidak ditetapkan",
+      "Kelas rawat": "Tidak ditetapkan",
+      "Penjamin": "JKN",
+      "Catatan": "Episode UC-001",
+      "Pengesahan peserta/keluarga": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T002_DOC-02_scan_normal.pdf": {
+    "source": "DOC-02_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                RS NUSA ARUNIKA\n                                         Form. 02\n               SURAT PERINTAH RAWAT INAP\n\n\n\nNo. surat                            UJI-SPRI-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nNo. SEP terkait                      UJI-SEP-0001\n\nTanggal / jam                         23/11/2026 / 10.00\n\nTanggal rencana masuk               23/11/2026\n\nJenis kontrol                      SPRI\n\nUnit tujuan                       Ruang rawat inap\n\nPoli / spesialis                         Penyakit dalam\n\nIndikasi                            Pneumonia; observasi rawat inap\n\nDiagnosis                             J18.9\n\nDokter                                                          dr. Arief Mahendra, Sp.PD\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. surat": "UJI-SPRI-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP terkait": "UJI-SEP-0001",
+      "Tanggal / jam": "23/11/2026 / 10.00",
+      "Tanggal rencana masuk": "23/11/2026",
+      "Jenis kontrol": "SPRI",
+      "Unit tujuan": "Ruang rawat inap",
+      "Poli / spesialis": "Penyakit dalam",
+      "Indikasi": "Pneumonia; observasi rawat inap",
+      "Diagnosis": "J18.9",
+      "Dokter": "dr. Arief Mahendra, Sp.PD",
+      "Pengesahan": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T003_DOC-03_scan_normal.pdf": {
+    "source": "DOC-03_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n Pneumonia unspecified - J18.9\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "Alasan rawat / anamnesis": "Batuk, demam dan sesak; observasi rawat inap.",
+      "Riwayat penyakit / alergi": "Tidak tercatat; status alergi belum diketahui.",
+      "Pemeriksaan fisik": "Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.",
+      "Penunjang": "Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.",
+      "Diagnosis awal": "Pneumonia",
+      "Diagnosis akhir utama": "Pneumonia unspecified - J18.9",
+      "Diagnosis sekunder": "Tidak tercatat.",
+      "Tindakan / prosedur": "Pengambilan darah, foto toraks, pemasangan infus perifer.",
+      "Terapi / perjalanan": "Terapi suportif  dan observasi; keluhan berkurang.",
+      "Komplikasi / konsultasi": "Tidak tercatat.",
+      "Kondisi / cara keluar": "Membaik; pulang atas izin dokter.",
+      "Obat pulang": "Tidak ditetapkan.",
+      "Tindak lanjut": "Kontrol 04/12/2026."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T004_DOC-04_scan_normal.pdf": {
+    "source": "DOC-04_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 04\n\n\nCATATAN PERKEMBANGAN PASIEN TERINTEGRASI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\n\n Tanggal / jam             Profesi        S / O / A / P                                                            Verifikasi\n\n 23/11/2026 10:00       Dokter           S: Batuk, demam, sesak. O: Suhu 38,2 C; RR 24/menit. A:   AM\n                                     Pneumonia. P: Pemeriksaan penunjang dan observasi\n                                                                       .\n\n 25/11/2026 09:00       Perawat         S: Keluhan berkurang. O: Observasi dilakukan. A:         RA\n                                   Perkembangan membaik. P: Lanjut pemantauan .\n\n 27/11/2026 09:00       Dokter           S: Keluhan membaik. O: Evaluasi akhir. A: Pneumonia J18.9.  AM\n                                          P: Pulang dan kontrol .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T005_DOC-05_scan_normal.pdf": {
+    "source": "DOC-05_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 05\n\n\nHASIL PEMERIKSAAN LABORATORIUM\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-LAB-001\n\nSpesimen / waktu\n Darah vena / 23/11/2026 10:30\n\nWaktu hasil\n 23/11/2026 12:00\n\n\n Pemeriksaan                          Hasil            Satuan             Nilai rujukan                        Flag\n\n Leukosit                         12.500           /uL             4.000 - 10.000              H\n\n Hemoglobin                       13,4            g/dL            13,0 - 17,0\n\n Trombosit                       250.000         /uL             150.000 - 450.000\n\n Hematokrit                     40        %             39 - 50\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-LAB-001",
+      "Spesimen / waktu": "Darah vena / 23/11/2026 10:30",
+      "Waktu hasil": "23/11/2026 12:00"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T006_DOC-06_scan_normal.pdf": {
+    "source": "DOC-06_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 06\n\n\nLAPORAN HASIL RADIOLOGI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-RAD-001\n\nTanggal / jam\n 23/11/2026 13:00\n\nPemeriksaan\n Foto toraks\n\nIndikasi\n Batuk, demam, sesak; dugaan pneumonia.\n\nTeknik\n Proyeksi PA.\n\nHasil pemeriksaan\n Opasitas lapang paru kanan bawah; tidak ada efusi yang dicatat.\n\nKesimpulan\n Gambaran opasitas basal kanan pneumonia.\n\nDokter pembaca\n dr. Nanda Wicaksana, Sp.Rad\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-RAD-001",
+      "Tanggal / jam": "23/11/2026 13:00",
+      "Pemeriksaan": "Foto toraks",
+      "Indikasi": "Batuk, demam, sesak; dugaan pneumonia.",
+      "Teknik": "Proyeksi PA.",
+      "Hasil pemeriksaan": "Opasitas lapang paru kanan bawah; tidak ada efusi yang dicatat.",
+      "Kesimpulan": "Gambaran opasitas basal kanan pneumonia.",
+      "Dokter pembaca": "dr. Nanda Wicaksana, Sp.Rad"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T007_DOC-07_scan_normal.pdf": {
+    "source": "DOC-07_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 07\n\n\nRESEP OBAT\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. resep\n UJI-RX-001\n\nTanggal\n 23/11/2026\n\nAlergi\n Belum diketahui\n\n\n R/ Nama obat                       Kekuatan / bentuk           Jumlah               Aturan pakai\n\n OBAT-UJI-A                     500 mg / tablet             10 tablet             Tidak tercatat\n\n OBAT-UJI-B                     5 mg / tablet               5 tablet              Tidak tercatat\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. resep": "UJI-RX-001",
+      "Tanggal": "23/11/2026",
+      "Alergi": "Belum diketahui"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T008_DOC-08_scan_normal.pdf": {
+    "source": "DOC-08_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 08\n                  RINCIAN BILLING RAWAT INAP\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNo. billing                     UJI-BIL-001\n\nPeriode                       23-27/11/2026\n\nTanggal cetak                 27/11/2026\n\n\n\n Uraian                                      Qty        Harga (Rp)            Jumlah (Rp)\n\n Kamar rawat                             4          750.000               3.000.000\n\n Jasa medis                              4          400.000               1.600.000\n\n Laboratorium                             1          350.000              350.000\n\n Radiologi                                1          450.000              450.000\n\n Farmasi                                 1          1.200.000             1.200.000\n\n Tindakan                                1          750.000              750.000\n\n Administrasi                              1          500.000              500.000\n\n                                      TOTAL              7.850.000\n\nTotal biaya pelayanan, bukan tarif INA-CBG.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "No. billing": "UJI-BIL-001",
+      "Periode": "23-27/11/2026",
+      "Tanggal cetak": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T009_DOC-09_scan_normal.pdf": {
+    "source": "DOC-09_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nomor": "UJI-KWT-0001",
+      "Tanggal": "27/11/2026",
+      "Uraian": "Rincian biaya rawat inap",
+      "Nominal": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T010_DOC-10_scan_normal.pdf": {
+    "source": "DOC-10_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-NOTA-001",
+      "Tanggal": "23/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "Layanan": "Laboratorium",
+      "Jumlah": "Rp350.000"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T011_DOC-11_scan_normal.pdf": {
+    "source": "DOC-11_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                         KLINIK TIRTA ARUNIKA\n                                         Form. 11\n                    SURAT RUJUKAN\n\n\n\nNo. rujukan                         UJI-RUJ-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nTanggal rujukan                       23/11/2026\n\nFaskes asal                                     Klinik Tirta Arunika\n\nFaskes tujuan                  RS Nusa Arunika\n\nPoli tujuan                             Penyakit dalam\n\nDiagnosis / kode                    Pneumonia - J18.9\n\nKeluhan                               Batuk, demam dan sesak\n\nAlasan rujukan                         Evaluasi pneumonia\n\nTindakan sebelum rujuk                Tidak tercatat\n\nDokter perujuk                               dr. Dimas Pranata\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. rujukan": "UJI-RUJ-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Tanggal rujukan": "23/11/2026",
+      "Faskes asal": "Klinik Tirta Arunika",
+      "Faskes tujuan": "RS Nusa Arunika",
+      "Poli tujuan": "Penyakit dalam",
+      "Diagnosis / kode": "Pneumonia - J18.9",
+      "Keluhan": "Batuk, demam dan sesak",
+      "Alasan rujukan": "Evaluasi pneumonia",
+      "Tindakan sebelum rujuk": "Tidak tercatat",
+      "Dokter perujuk": "dr. Dimas Pranata",
+      "Pengesahan": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T012_DOC-12_scan_normal.pdf": {
+    "source": "DOC-12_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 12\n                           RINGKASAN DATA E-KLAIM\n\n\n\n ID episode                   UC-001                                           Cara keluar                     Pulang atas izin dokter\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis utama                 J18.9 - Pneumonia unspecified\n\n Nama pasien                    Rizky Aditya Pratama                                    Diagnosis sekunder               Tidak tercatat\n\n No. RM                       UJI-RM-0001                                         Prosedur                      Pengambilan darah, foto toraks, infus perifer\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                          Kode prosedur                   Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                             DPJP                                                  dr. Arief Mahendra, Sp.PD\n\n Jenis pelayanan                RITL / rawat inap                                                   Billing sumber                  Rp7.850.000\n\n Tanggal masuk                  23/11/2026                                     Kode grouper                 TIDAK DIHITUNG\n\n Tanggal keluar                   27/11/2026                                                       Tarif klaim                   TIDAK DIHITUNG\n\n Lama rawat                   4 malam                                                 Status pengiriman               Data rekaan; tidak diunggah\n\n\n\n\n\nHasil grouper dan tarif belum tersedia.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "ID episode": "UC-001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Jenis pelayanan": "RITL / rawat inap",
+      "Tanggal masuk": "23/11/2026",
+      "Tanggal keluar": "27/11/2026",
+      "Lama rawat": "4 malam",
+      "Cara keluar": "Pulang atas izin dokter",
+      "Diagnosis utama": "J18.9 - Pneumonia unspecified",
+      "Diagnosis sekunder": "Tidak tercatat",
+      "Prosedur": "Pengambilan darah, foto toraks, infus perifer",
+      "Kode prosedur": "Tidak ditetapkan",
+      "DPJP": "dr. Arief Mahendra, Sp.PD",
+      "Billing sumber": "Rp7.850.000",
+      "Kode grouper": "TIDAK DIHITUNG",
+      "Tarif klaim": "TIDAK DIHITUNG",
+      "Status pengiriman": "Data rekaan; tidak diunggah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T013_DOC-13_scan_normal.pdf": {
+    "source": "DOC-13_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 13\n\n               CHECKLIST KELENGKAPAN KLAIM RAWAT INAP\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nPasien                              Rizky Aditya Pratama\n\nNo. RM                           UJI-RM-0001\n\nNo. SEP                           UJI-SEP-0001\n\nTanggal masuk / keluar                23/11/2026 - 27/11/2026\n\n\nRincian pemeriksaan / pengajuan\n\n SEP                            Ada\n\n Resume medis                   Ada\n\n Laporan tindakan                 Ada\n\n Hasil pemeriksaan penunjang        Lab dan radiologi\n\n Surat perintah rawat inap           Ada\n\n Pernyataan tim antifraud            Ada\n\n Checklist RS                    Dokumen ini\n\n Luaran sistem klaim                  Representasi saja; tidak diunggah\n\n\nPetugas pemeriksa\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Tanggal masuk / keluar": "23/11/2026 - 27/11/2026",
+      "SEP": "Ada",
+      "Resume medis": "Ada",
+      "Laporan tindakan": "Ada",
+      "Hasil pemeriksaan penunjang": "Lab dan radiologi",
+      "Surat perintah rawat inap": "Ada",
+      "Pernyataan tim antifraud": "Ada",
+      "Checklist RS": "Dokumen ini",
+      "Luaran sistem klaim": "Representasi saja; tidak diunggah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T014_DOC-14_scan_normal.pdf": {
+    "source": "DOC-14_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 14\n\n\nLAPORAN TINDAKAN MEDIS NONBEDAH\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. tindakan\n UJI-TD-001\n\nTanggal / jam\n 23/11/2026 11:00\n\nDiagnosis / indikasi\n Pneumonia J18.9; akses perifer untuk perawatan .\n\nJenis tindakan\n Pemasangan infus perifer\n\nPelaksana / pendamping\n Perawat R. Anindita / tidak dicatat\n\nUraian tindakan\n Pemasangan akses infus perifer tercatat.\n\nHasil / komplikasi\n Tindakan tercatat selesai; komplikasi tidak dicatat.\n\nEvaluasi / tindak lanjut\n Pemantauan selama rawat inap .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. tindakan": "UJI-TD-001",
+      "Tanggal / jam": "23/11/2026 11:00",
+      "Diagnosis / indikasi": "Pneumonia J18.9; akses perifer untuk perawatan .",
+      "Jenis tindakan": "Pemasangan infus perifer",
+      "Pelaksana / pendamping": "Perawat R. Anindita / tidak dicatat",
+      "Uraian tindakan": "Pemasangan akses infus perifer tercatat.",
+      "Hasil / komplikasi": "Tindakan tercatat selesai; komplikasi tidak dicatat.",
+      "Evaluasi / tindak lanjut": "Pemantauan selama rawat inap ."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T015_DOC-15_scan_normal.pdf": {
+    "source": "DOC-15_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 15\n\n            PERNYATAAN PEMERIKSAAN KLAIM TIM ANTIFRAUD\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor dokumen                     UJI-AF-0001\n\nTim pemeriksa                        Tim Kendali Mutu\n\nReferensi tim                         Tidak ada SK nyata\n\nJumlah episode                    1 rawat inap\n\nTujuan                              Pengujian OCR internal\n\n\nRincian pemeriksaan / pengajuan\n\n Ruang lingkup                      Pemeriksaan administratif berkas rawat inap.\n\n Hasil pemeriksaan                       Berkas contoh tersedia; tidak ada verifikasi klaim nyata.\n\n Catatan                             Pernyataan ini hanya menguji pembacaan teks dan field.\n\n\nKetua tim\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor dokumen": "UJI-AF-0001",
+      "Tim pemeriksa": "Tim Kendali Mutu",
+      "Referensi tim": "Tidak ada SK nyata",
+      "Jumlah episode": "1 rawat inap",
+      "Tujuan": "Pengujian OCR internal",
+      "Ruang lingkup": "Pemeriksaan administratif berkas rawat inap.",
+      "Hasil pemeriksaan": "Berkas contoh tersedia; tidak ada verifikasi klaim nyata.",
+      "Catatan": "Pernyataan ini hanya menguji pembacaan teks dan field."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T016_DOC-16_scan_normal.pdf": {
+    "source": "DOC-16_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 16\n\n                   SURAT PENGAJUAN KLAIM FKRTL\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-ADM-0001\n\nLampiran                         1 episode rawat inap\n\nPerihal                            Pengajuan klaim rawat inap\n\nTujuan                                 Unit administrasi klaim\n\n\nRincian pemeriksaan / pengajuan\n\n Rawat jalan                       0 kasus\n\n Rawat inap                        1 kasus\n\n Jumlah paket berkas                1\n\n Data elektronik                     Contoh offline; tidak dikirim\n\n Nominal contoh OCR                Rp7.850.000 (bukan nilai klaim)\n\n Keterangan                           Surat ini tidak mengajukan pembayaran apa pun.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor surat": "UJI-ADM-0001",
+      "Lampiran": "1 episode rawat inap",
+      "Perihal": "Pengajuan klaim rawat inap",
+      "Tujuan": "Unit administrasi klaim",
+      "Rawat jalan": "0 kasus",
+      "Rawat inap": "1 kasus",
+      "Jumlah paket berkas": "1",
+      "Data elektronik": "Contoh offline; tidak dikirim",
+      "Nominal contoh OCR": "Rp7.850.000 (bukan nilai klaim)",
+      "Keterangan": "Surat ini tidak mengajukan pembayaran apa pun."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T017_DOC-17_scan_normal.pdf": {
+    "source": "DOC-17_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 17\n                KUITANSI PENGAJUAN KLAIM FKRTL\n\n\n\nNomor                     UJI-ADM-KWT-001\n\nTanggal                      28/11/2026\n\nPeriode                    November 2026\n\nPemberi / pihak pembayar     Penjamin JKN\n\nPenerima               RS Nusa Arunika\n\nUraian                          Nominal belum ditetapkan sebagai nilai klaim\n\nNominal contoh              Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nArea meterai: belum dibubuhi\n\nTidak ada meterai asli, tanda tangan asli atau transaksi nyata.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-ADM-KWT-001",
+      "Tanggal": "28/11/2026",
+      "Periode": "November 2026",
+      "Pemberi / pihak pembayar": "Penjamin JKN",
+      "Penerima": "RS Nusa Arunika",
+      "Uraian": "Nominal belum ditetapkan sebagai nilai klaim",
+      "Nominal contoh": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T018_DOC-18_scan_normal.pdf": {
+    "source": "DOC-18_Master_A.pdf",
+    "condition": "scan_normal",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 18\n\n             SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-SPTJM-0001\n\nNama pejabat                      Rendra Mahardika\n\nJabatan                            Pimpinan fasilitas\n\nLingkup                          1 episode rawat inap UC-001\n\n\nRincian pemeriksaan / pengajuan\n\n Pernyataan                         Data pengajuan belum disahkan.\n\n Tanggung jawab                    Contoh struktur pernyataan; tidak menimbulkan kewajiban hukum atau hak\n                                    pembayaran.\n\n Pengesahan                          Tidak ada meterai atau tanda tangan yang sah.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor surat": "UJI-SPTJM-0001",
+      "Nama pejabat": "Rendra Mahardika",
+      "Jabatan": "Pimpinan fasilitas",
+      "Lingkup": "1 episode rawat inap UC-001",
+      "Pernyataan": "Data pengajuan belum disahkan.",
+      "Tanggung jawab": "Contoh struktur pernyataan; tidak menimbulkan kewajiban hukum atau hak pembayaran.",
+      "Pengesahan": "Tidak ada meterai atau tanda tangan yang sah."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T019_DOC-01_rot_180.pdf": {
+    "source": "DOC-01_Master_A.pdf",
+    "condition": "rot_180",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        180
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 01\n                             SURAT ELIGIBILITAS PESERTA\n\n\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis awal                Pneumonia - J18.9\n\n Tgl. SEP                        23/11/2026                                          No. registrasi                  UJI-REG-0001\n\n Nama pasien                    Rizky Aditya Pratama                                   Peserta                         Tidak tercatat\n\n No. RM                       UJI-RM-0001                                             Jenis rawat                   Rawat inap\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                                 Jenis kunjungan                  Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                                             Poli perujuk                      Tidak ditetapkan\n\n Tanggal lahir                     Tidak ditetapkan                                       Kelas hak                        Tidak ditetapkan\n\n No. telepon                      Tidak ditetapkan                                       Kelas rawat                      Tidak ditetapkan\n\n Sub/spesialis                     Penyakit dalam                                      Penjamin                   JKN\n\n Dokter                                                dr. Arief Mahendra, Sp.PD                                      Catatan                        Episode UC-001\n\n Faskes perujuk                         Klinik Tirta Arunika                                   Pengesahan peserta/keluarga     ________________\n\n No. rujukan                    UJI-RUJ-0001\n\n\n\n\n\nStatus penerbitan: belum terverifikasi.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. SEP": "UJI-SEP-0001",
+      "Tgl. SEP": "23/11/2026",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Tanggal lahir": "Tidak ditetapkan",
+      "No. telepon": "Tidak ditetapkan",
+      "Sub/spesialis": "Penyakit dalam",
+      "Dokter": "dr. Arief Mahendra, Sp.PD",
+      "Faskes perujuk": "Klinik Tirta Arunika",
+      "No. rujukan": "UJI-RUJ-0001",
+      "Diagnosis awal": "Pneumonia - J18.9",
+      "No. registrasi": "UJI-REG-0001",
+      "Peserta": "Tidak tercatat",
+      "Jenis rawat": "Rawat inap",
+      "Jenis kunjungan": "Tidak ditetapkan",
+      "Poli perujuk": "Tidak ditetapkan",
+      "Kelas hak": "Tidak ditetapkan",
+      "Kelas rawat": "Tidak ditetapkan",
+      "Penjamin": "JKN",
+      "Catatan": "Episode UC-001",
+      "Pengesahan peserta/keluarga": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T020_DOC-02_rot_90.pdf": {
+    "source": "DOC-02_Master_A.pdf",
+    "condition": "rot_90",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        90
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                RS NUSA ARUNIKA\n                                         Form. 02\n               SURAT PERINTAH RAWAT INAP\n\n\n\nNo. surat                            UJI-SPRI-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nNo. SEP terkait                      UJI-SEP-0001\n\nTanggal / jam                         23/11/2026 / 10.00\n\nTanggal rencana masuk               23/11/2026\n\nJenis kontrol                      SPRI\n\nUnit tujuan                       Ruang rawat inap\n\nPoli / spesialis                         Penyakit dalam\n\nIndikasi                            Pneumonia; observasi rawat inap\n\nDiagnosis                             J18.9\n\nDokter                                                          dr. Arief Mahendra, Sp.PD\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. surat": "UJI-SPRI-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP terkait": "UJI-SEP-0001",
+      "Tanggal / jam": "23/11/2026 / 10.00",
+      "Tanggal rencana masuk": "23/11/2026",
+      "Jenis kontrol": "SPRI",
+      "Unit tujuan": "Ruang rawat inap",
+      "Poli / spesialis": "Penyakit dalam",
+      "Indikasi": "Pneumonia; observasi rawat inap",
+      "Diagnosis": "J18.9",
+      "Dokter": "dr. Arief Mahendra, Sp.PD",
+      "Pengesahan": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T021_DOC-03_rot_270.pdf": {
+    "source": "DOC-03_Master_A.pdf",
+    "condition": "rot_270",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        270
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n Pneumonia unspecified - J18.9\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "Alasan rawat / anamnesis": "Batuk, demam dan sesak; observasi rawat inap.",
+      "Riwayat penyakit / alergi": "Tidak tercatat; status alergi belum diketahui.",
+      "Pemeriksaan fisik": "Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.",
+      "Penunjang": "Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.",
+      "Diagnosis awal": "Pneumonia",
+      "Diagnosis akhir utama": "Pneumonia unspecified - J18.9",
+      "Diagnosis sekunder": "Tidak tercatat.",
+      "Tindakan / prosedur": "Pengambilan darah, foto toraks, pemasangan infus perifer.",
+      "Terapi / perjalanan": "Terapi suportif  dan observasi; keluhan berkurang.",
+      "Komplikasi / konsultasi": "Tidak tercatat.",
+      "Kondisi / cara keluar": "Membaik; pulang atas izin dokter.",
+      "Obat pulang": "Tidak ditetapkan.",
+      "Tindak lanjut": "Kontrol 04/12/2026."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T022_DOC-04_rot_15.pdf": {
+    "source": "DOC-04_Master_A.pdf",
+    "condition": "rot_15",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        15
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 04\n\n\nCATATAN PERKEMBANGAN PASIEN TERINTEGRASI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\n\n Tanggal / jam             Profesi        S / O / A / P                                                            Verifikasi\n\n 23/11/2026 10:00       Dokter           S: Batuk, demam, sesak. O: Suhu 38,2 C; RR 24/menit. A:   AM\n                                     Pneumonia. P: Pemeriksaan penunjang dan observasi\n                                                                       .\n\n 25/11/2026 09:00       Perawat         S: Keluhan berkurang. O: Observasi dilakukan. A:         RA\n                                   Perkembangan membaik. P: Lanjut pemantauan .\n\n 27/11/2026 09:00       Dokter           S: Keluhan membaik. O: Evaluasi akhir. A: Pneumonia J18.9.  AM\n                                          P: Pulang dan kontrol .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T023_DOC-05_rot_-5.pdf": {
+    "source": "DOC-05_Master_A.pdf",
+    "condition": "rot_-5",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        -5
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 05\n\n\nHASIL PEMERIKSAAN LABORATORIUM\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-LAB-001\n\nSpesimen / waktu\n Darah vena / 23/11/2026 10:30\n\nWaktu hasil\n 23/11/2026 12:00\n\n\n Pemeriksaan                          Hasil            Satuan             Nilai rujukan                        Flag\n\n Leukosit                         12.500           /uL             4.000 - 10.000              H\n\n Hemoglobin                       13,4            g/dL            13,0 - 17,0\n\n Trombosit                       250.000         /uL             150.000 - 450.000\n\n Hematokrit                     40        %             39 - 50\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-LAB-001",
+      "Spesimen / waktu": "Darah vena / 23/11/2026 10:30",
+      "Waktu hasil": "23/11/2026 12:00"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T024_DOC-06_rot_30.pdf": {
+    "source": "DOC-06_Master_A.pdf",
+    "condition": "rot_30",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        30
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 06\n\n\nLAPORAN HASIL RADIOLOGI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-RAD-001\n\nTanggal / jam\n 23/11/2026 13:00\n\nPemeriksaan\n Foto toraks\n\nIndikasi\n Batuk, demam, sesak; dugaan pneumonia.\n\nTeknik\n Proyeksi PA.\n\nHasil pemeriksaan\n Opasitas lapang paru kanan bawah; tidak ada efusi yang dicatat.\n\nKesimpulan\n Gambaran opasitas basal kanan pneumonia.\n\nDokter pembaca\n dr. Nanda Wicaksana, Sp.Rad\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-RAD-001",
+      "Tanggal / jam": "23/11/2026 13:00",
+      "Pemeriksaan": "Foto toraks",
+      "Indikasi": "Batuk, demam, sesak; dugaan pneumonia.",
+      "Teknik": "Proyeksi PA.",
+      "Hasil pemeriksaan": "Opasitas lapang paru kanan bawah; tidak ada efusi yang dicatat.",
+      "Kesimpulan": "Gambaran opasitas basal kanan pneumonia.",
+      "Dokter pembaca": "dr. Nanda Wicaksana, Sp.Rad"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T025_DOC-07_rot_180.pdf": {
+    "source": "DOC-07_Master_A.pdf",
+    "condition": "rot_180",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        180
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 07\n\n\nRESEP OBAT\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. resep\n UJI-RX-001\n\nTanggal\n 23/11/2026\n\nAlergi\n Belum diketahui\n\n\n R/ Nama obat                       Kekuatan / bentuk           Jumlah               Aturan pakai\n\n OBAT-UJI-A                     500 mg / tablet             10 tablet             Tidak tercatat\n\n OBAT-UJI-B                     5 mg / tablet               5 tablet              Tidak tercatat\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. resep": "UJI-RX-001",
+      "Tanggal": "23/11/2026",
+      "Alergi": "Belum diketahui"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T026_DOC-08_rot_90.pdf": {
+    "source": "DOC-08_Master_A.pdf",
+    "condition": "rot_90",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        90
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 08\n                  RINCIAN BILLING RAWAT INAP\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNo. billing                     UJI-BIL-001\n\nPeriode                       23-27/11/2026\n\nTanggal cetak                 27/11/2026\n\n\n\n Uraian                                      Qty        Harga (Rp)            Jumlah (Rp)\n\n Kamar rawat                             4          750.000               3.000.000\n\n Jasa medis                              4          400.000               1.600.000\n\n Laboratorium                             1          350.000              350.000\n\n Radiologi                                1          450.000              450.000\n\n Farmasi                                 1          1.200.000             1.200.000\n\n Tindakan                                1          750.000              750.000\n\n Administrasi                              1          500.000              500.000\n\n                                      TOTAL              7.850.000\n\nTotal biaya pelayanan, bukan tarif INA-CBG.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "No. billing": "UJI-BIL-001",
+      "Periode": "23-27/11/2026",
+      "Tanggal cetak": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T027_DOC-09_rot_270.pdf": {
+    "source": "DOC-09_Master_A.pdf",
+    "condition": "rot_270",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        270
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nomor": "UJI-KWT-0001",
+      "Tanggal": "27/11/2026",
+      "Uraian": "Rincian biaya rawat inap",
+      "Nominal": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T028_DOC-10_rot_15.pdf": {
+    "source": "DOC-10_Master_A.pdf",
+    "condition": "rot_15",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        15
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-NOTA-001",
+      "Tanggal": "23/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "Layanan": "Laboratorium",
+      "Jumlah": "Rp350.000"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T029_DOC-11_rot_-5.pdf": {
+    "source": "DOC-11_Master_A.pdf",
+    "condition": "rot_-5",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        -5
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                         KLINIK TIRTA ARUNIKA\n                                         Form. 11\n                    SURAT RUJUKAN\n\n\n\nNo. rujukan                         UJI-RUJ-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nTanggal rujukan                       23/11/2026\n\nFaskes asal                                     Klinik Tirta Arunika\n\nFaskes tujuan                  RS Nusa Arunika\n\nPoli tujuan                             Penyakit dalam\n\nDiagnosis / kode                    Pneumonia - J18.9\n\nKeluhan                               Batuk, demam dan sesak\n\nAlasan rujukan                         Evaluasi pneumonia\n\nTindakan sebelum rujuk                Tidak tercatat\n\nDokter perujuk                               dr. Dimas Pranata\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. rujukan": "UJI-RUJ-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Tanggal rujukan": "23/11/2026",
+      "Faskes asal": "Klinik Tirta Arunika",
+      "Faskes tujuan": "RS Nusa Arunika",
+      "Poli tujuan": "Penyakit dalam",
+      "Diagnosis / kode": "Pneumonia - J18.9",
+      "Keluhan": "Batuk, demam dan sesak",
+      "Alasan rujukan": "Evaluasi pneumonia",
+      "Tindakan sebelum rujuk": "Tidak tercatat",
+      "Dokter perujuk": "dr. Dimas Pranata",
+      "Pengesahan": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T030_DOC-12_rot_30.pdf": {
+    "source": "DOC-12_Master_A.pdf",
+    "condition": "rot_30",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        30
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 12\n                           RINGKASAN DATA E-KLAIM\n\n\n\n ID episode                   UC-001                                           Cara keluar                     Pulang atas izin dokter\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis utama                 J18.9 - Pneumonia unspecified\n\n Nama pasien                    Rizky Aditya Pratama                                    Diagnosis sekunder               Tidak tercatat\n\n No. RM                       UJI-RM-0001                                         Prosedur                      Pengambilan darah, foto toraks, infus perifer\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                          Kode prosedur                   Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                             DPJP                                                  dr. Arief Mahendra, Sp.PD\n\n Jenis pelayanan                RITL / rawat inap                                                   Billing sumber                  Rp7.850.000\n\n Tanggal masuk                  23/11/2026                                     Kode grouper                 TIDAK DIHITUNG\n\n Tanggal keluar                   27/11/2026                                                       Tarif klaim                   TIDAK DIHITUNG\n\n Lama rawat                   4 malam                                                 Status pengiriman               Data rekaan; tidak diunggah\n\n\n\n\n\nHasil grouper dan tarif belum tersedia.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "ID episode": "UC-001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Jenis pelayanan": "RITL / rawat inap",
+      "Tanggal masuk": "23/11/2026",
+      "Tanggal keluar": "27/11/2026",
+      "Lama rawat": "4 malam",
+      "Cara keluar": "Pulang atas izin dokter",
+      "Diagnosis utama": "J18.9 - Pneumonia unspecified",
+      "Diagnosis sekunder": "Tidak tercatat",
+      "Prosedur": "Pengambilan darah, foto toraks, infus perifer",
+      "Kode prosedur": "Tidak ditetapkan",
+      "DPJP": "dr. Arief Mahendra, Sp.PD",
+      "Billing sumber": "Rp7.850.000",
+      "Kode grouper": "TIDAK DIHITUNG",
+      "Tarif klaim": "TIDAK DIHITUNG",
+      "Status pengiriman": "Data rekaan; tidak diunggah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T031_DOC-13_rot_180.pdf": {
+    "source": "DOC-13_Master_A.pdf",
+    "condition": "rot_180",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        180
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 13\n\n               CHECKLIST KELENGKAPAN KLAIM RAWAT INAP\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nPasien                              Rizky Aditya Pratama\n\nNo. RM                           UJI-RM-0001\n\nNo. SEP                           UJI-SEP-0001\n\nTanggal masuk / keluar                23/11/2026 - 27/11/2026\n\n\nRincian pemeriksaan / pengajuan\n\n SEP                            Ada\n\n Resume medis                   Ada\n\n Laporan tindakan                 Ada\n\n Hasil pemeriksaan penunjang        Lab dan radiologi\n\n Surat perintah rawat inap           Ada\n\n Pernyataan tim antifraud            Ada\n\n Checklist RS                    Dokumen ini\n\n Luaran sistem klaim                  Representasi saja; tidak diunggah\n\n\nPetugas pemeriksa\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Tanggal masuk / keluar": "23/11/2026 - 27/11/2026",
+      "SEP": "Ada",
+      "Resume medis": "Ada",
+      "Laporan tindakan": "Ada",
+      "Hasil pemeriksaan penunjang": "Lab dan radiologi",
+      "Surat perintah rawat inap": "Ada",
+      "Pernyataan tim antifraud": "Ada",
+      "Checklist RS": "Dokumen ini",
+      "Luaran sistem klaim": "Representasi saja; tidak diunggah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T032_DOC-14_rot_90.pdf": {
+    "source": "DOC-14_Master_A.pdf",
+    "condition": "rot_90",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        90
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 14\n\n\nLAPORAN TINDAKAN MEDIS NONBEDAH\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. tindakan\n UJI-TD-001\n\nTanggal / jam\n 23/11/2026 11:00\n\nDiagnosis / indikasi\n Pneumonia J18.9; akses perifer untuk perawatan .\n\nJenis tindakan\n Pemasangan infus perifer\n\nPelaksana / pendamping\n Perawat R. Anindita / tidak dicatat\n\nUraian tindakan\n Pemasangan akses infus perifer tercatat.\n\nHasil / komplikasi\n Tindakan tercatat selesai; komplikasi tidak dicatat.\n\nEvaluasi / tindak lanjut\n Pemantauan selama rawat inap .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. tindakan": "UJI-TD-001",
+      "Tanggal / jam": "23/11/2026 11:00",
+      "Diagnosis / indikasi": "Pneumonia J18.9; akses perifer untuk perawatan .",
+      "Jenis tindakan": "Pemasangan infus perifer",
+      "Pelaksana / pendamping": "Perawat R. Anindita / tidak dicatat",
+      "Uraian tindakan": "Pemasangan akses infus perifer tercatat.",
+      "Hasil / komplikasi": "Tindakan tercatat selesai; komplikasi tidak dicatat.",
+      "Evaluasi / tindak lanjut": "Pemantauan selama rawat inap ."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T033_DOC-15_rot_270.pdf": {
+    "source": "DOC-15_Master_A.pdf",
+    "condition": "rot_270",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        270
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 15\n\n            PERNYATAAN PEMERIKSAAN KLAIM TIM ANTIFRAUD\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor dokumen                     UJI-AF-0001\n\nTim pemeriksa                        Tim Kendali Mutu\n\nReferensi tim                         Tidak ada SK nyata\n\nJumlah episode                    1 rawat inap\n\nTujuan                              Pengujian OCR internal\n\n\nRincian pemeriksaan / pengajuan\n\n Ruang lingkup                      Pemeriksaan administratif berkas rawat inap.\n\n Hasil pemeriksaan                       Berkas contoh tersedia; tidak ada verifikasi klaim nyata.\n\n Catatan                             Pernyataan ini hanya menguji pembacaan teks dan field.\n\n\nKetua tim\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor dokumen": "UJI-AF-0001",
+      "Tim pemeriksa": "Tim Kendali Mutu",
+      "Referensi tim": "Tidak ada SK nyata",
+      "Jumlah episode": "1 rawat inap",
+      "Tujuan": "Pengujian OCR internal",
+      "Ruang lingkup": "Pemeriksaan administratif berkas rawat inap.",
+      "Hasil pemeriksaan": "Berkas contoh tersedia; tidak ada verifikasi klaim nyata.",
+      "Catatan": "Pernyataan ini hanya menguji pembacaan teks dan field."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T034_DOC-16_rot_15.pdf": {
+    "source": "DOC-16_Master_A.pdf",
+    "condition": "rot_15",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        15
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 16\n\n                   SURAT PENGAJUAN KLAIM FKRTL\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-ADM-0001\n\nLampiran                         1 episode rawat inap\n\nPerihal                            Pengajuan klaim rawat inap\n\nTujuan                                 Unit administrasi klaim\n\n\nRincian pemeriksaan / pengajuan\n\n Rawat jalan                       0 kasus\n\n Rawat inap                        1 kasus\n\n Jumlah paket berkas                1\n\n Data elektronik                     Contoh offline; tidak dikirim\n\n Nominal contoh OCR                Rp7.850.000 (bukan nilai klaim)\n\n Keterangan                           Surat ini tidak mengajukan pembayaran apa pun.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor surat": "UJI-ADM-0001",
+      "Lampiran": "1 episode rawat inap",
+      "Perihal": "Pengajuan klaim rawat inap",
+      "Tujuan": "Unit administrasi klaim",
+      "Rawat jalan": "0 kasus",
+      "Rawat inap": "1 kasus",
+      "Jumlah paket berkas": "1",
+      "Data elektronik": "Contoh offline; tidak dikirim",
+      "Nominal contoh OCR": "Rp7.850.000 (bukan nilai klaim)",
+      "Keterangan": "Surat ini tidak mengajukan pembayaran apa pun."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T035_DOC-17_rot_-5.pdf": {
+    "source": "DOC-17_Master_A.pdf",
+    "condition": "rot_-5",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        -5
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 17\n                KUITANSI PENGAJUAN KLAIM FKRTL\n\n\n\nNomor                     UJI-ADM-KWT-001\n\nTanggal                      28/11/2026\n\nPeriode                    November 2026\n\nPemberi / pihak pembayar     Penjamin JKN\n\nPenerima               RS Nusa Arunika\n\nUraian                          Nominal belum ditetapkan sebagai nilai klaim\n\nNominal contoh              Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nArea meterai: belum dibubuhi\n\nTidak ada meterai asli, tanda tangan asli atau transaksi nyata.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-ADM-KWT-001",
+      "Tanggal": "28/11/2026",
+      "Periode": "November 2026",
+      "Pemberi / pihak pembayar": "Penjamin JKN",
+      "Penerima": "RS Nusa Arunika",
+      "Uraian": "Nominal belum ditetapkan sebagai nilai klaim",
+      "Nominal contoh": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T036_DOC-18_rot_30.pdf": {
+    "source": "DOC-18_Master_A.pdf",
+    "condition": "rot_30",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        30
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 18\n\n             SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-SPTJM-0001\n\nNama pejabat                      Rendra Mahardika\n\nJabatan                            Pimpinan fasilitas\n\nLingkup                          1 episode rawat inap UC-001\n\n\nRincian pemeriksaan / pengajuan\n\n Pernyataan                         Data pengajuan belum disahkan.\n\n Tanggung jawab                    Contoh struktur pernyataan; tidak menimbulkan kewajiban hukum atau hak\n                                    pembayaran.\n\n Pengesahan                          Tidak ada meterai atau tanda tangan yang sah.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor surat": "UJI-SPTJM-0001",
+      "Nama pejabat": "Rendra Mahardika",
+      "Jabatan": "Pimpinan fasilitas",
+      "Lingkup": "1 episode rawat inap UC-001",
+      "Pernyataan": "Data pengajuan belum disahkan.",
+      "Tanggung jawab": "Contoh struktur pernyataan; tidak menimbulkan kewajiban hukum atau hak pembayaran.",
+      "Pengesahan": "Tidak ada meterai atau tanda tangan yang sah."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T037_DOC-01_blur.pdf": {
+    "source": "DOC-01_Master_A.pdf",
+    "condition": "blur",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "blur",
+        2.4
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 01\n                             SURAT ELIGIBILITAS PESERTA\n\n\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis awal                Pneumonia - J18.9\n\n Tgl. SEP                        23/11/2026                                          No. registrasi                  UJI-REG-0001\n\n Nama pasien                    Rizky Aditya Pratama                                   Peserta                         Tidak tercatat\n\n No. RM                       UJI-RM-0001                                             Jenis rawat                   Rawat inap\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                                 Jenis kunjungan                  Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                                             Poli perujuk                      Tidak ditetapkan\n\n Tanggal lahir                     Tidak ditetapkan                                       Kelas hak                        Tidak ditetapkan\n\n No. telepon                      Tidak ditetapkan                                       Kelas rawat                      Tidak ditetapkan\n\n Sub/spesialis                     Penyakit dalam                                      Penjamin                   JKN\n\n Dokter                                                dr. Arief Mahendra, Sp.PD                                      Catatan                        Episode UC-001\n\n Faskes perujuk                         Klinik Tirta Arunika                                   Pengesahan peserta/keluarga     ________________\n\n No. rujukan                    UJI-RUJ-0001\n\n\n\n\n\nStatus penerbitan: belum terverifikasi.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. SEP": "UJI-SEP-0001",
+      "Tgl. SEP": "23/11/2026",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Tanggal lahir": "Tidak ditetapkan",
+      "No. telepon": "Tidak ditetapkan",
+      "Sub/spesialis": "Penyakit dalam",
+      "Dokter": "dr. Arief Mahendra, Sp.PD",
+      "Faskes perujuk": "Klinik Tirta Arunika",
+      "No. rujukan": "UJI-RUJ-0001",
+      "Diagnosis awal": "Pneumonia - J18.9",
+      "No. registrasi": "UJI-REG-0001",
+      "Peserta": "Tidak tercatat",
+      "Jenis rawat": "Rawat inap",
+      "Jenis kunjungan": "Tidak ditetapkan",
+      "Poli perujuk": "Tidak ditetapkan",
+      "Kelas hak": "Tidak ditetapkan",
+      "Kelas rawat": "Tidak ditetapkan",
+      "Penjamin": "JKN",
+      "Catatan": "Episode UC-001",
+      "Pengesahan peserta/keluarga": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T038_DOC-02_low_res.pdf": {
+    "source": "DOC-02_Master_A.pdf",
+    "condition": "low_res",
+    "dpi_render": 72,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                RS NUSA ARUNIKA\n                                         Form. 02\n               SURAT PERINTAH RAWAT INAP\n\n\n\nNo. surat                            UJI-SPRI-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nNo. SEP terkait                      UJI-SEP-0001\n\nTanggal / jam                         23/11/2026 / 10.00\n\nTanggal rencana masuk               23/11/2026\n\nJenis kontrol                      SPRI\n\nUnit tujuan                       Ruang rawat inap\n\nPoli / spesialis                         Penyakit dalam\n\nIndikasi                            Pneumonia; observasi rawat inap\n\nDiagnosis                             J18.9\n\nDokter                                                          dr. Arief Mahendra, Sp.PD\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. surat": "UJI-SPRI-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP terkait": "UJI-SEP-0001",
+      "Tanggal / jam": "23/11/2026 / 10.00",
+      "Tanggal rencana masuk": "23/11/2026",
+      "Jenis kontrol": "SPRI",
+      "Unit tujuan": "Ruang rawat inap",
+      "Poli / spesialis": "Penyakit dalam",
+      "Indikasi": "Pneumonia; observasi rawat inap",
+      "Diagnosis": "J18.9",
+      "Dokter": "dr. Arief Mahendra, Sp.PD",
+      "Pengesahan": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T039_DOC-03_fade.pdf": {
+    "source": "DOC-03_Master_A.pdf",
+    "condition": "fade",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "fade",
+        0.72
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n Pneumonia unspecified - J18.9\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "Alasan rawat / anamnesis": "Batuk, demam dan sesak; observasi rawat inap.",
+      "Riwayat penyakit / alergi": "Tidak tercatat; status alergi belum diketahui.",
+      "Pemeriksaan fisik": "Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.",
+      "Penunjang": "Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.",
+      "Diagnosis awal": "Pneumonia",
+      "Diagnosis akhir utama": "Pneumonia unspecified - J18.9",
+      "Diagnosis sekunder": "Tidak tercatat.",
+      "Tindakan / prosedur": "Pengambilan darah, foto toraks, pemasangan infus perifer.",
+      "Terapi / perjalanan": "Terapi suportif  dan observasi; keluhan berkurang.",
+      "Komplikasi / konsultasi": "Tidak tercatat.",
+      "Kondisi / cara keluar": "Membaik; pulang atas izin dokter.",
+      "Obat pulang": "Tidak ditetapkan.",
+      "Tindak lanjut": "Kontrol 04/12/2026."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T040_DOC-04_compression.pdf": {
+    "source": "DOC-04_Master_A.pdf",
+    "condition": "compression",
+    "dpi_render": 120,
+    "operations": [
+      [
+        "jpeg",
+        8
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 04\n\n\nCATATAN PERKEMBANGAN PASIEN TERINTEGRASI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\n\n Tanggal / jam             Profesi        S / O / A / P                                                            Verifikasi\n\n 23/11/2026 10:00       Dokter           S: Batuk, demam, sesak. O: Suhu 38,2 C; RR 24/menit. A:   AM\n                                     Pneumonia. P: Pemeriksaan penunjang dan observasi\n                                                                       .\n\n 25/11/2026 09:00       Perawat         S: Keluhan berkurang. O: Observasi dilakukan. A:         RA\n                                   Perkembangan membaik. P: Lanjut pemantauan .\n\n 27/11/2026 09:00       Dokter           S: Keluhan membaik. O: Evaluasi akhir. A: Pneumonia J18.9.  AM\n                                          P: Pulang dan kontrol .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T041_DOC-05_dark.pdf": {
+    "source": "DOC-05_Master_A.pdf",
+    "condition": "dark",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "dark",
+        0.45
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 05\n\n\nHASIL PEMERIKSAAN LABORATORIUM\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-LAB-001\n\nSpesimen / waktu\n Darah vena / 23/11/2026 10:30\n\nWaktu hasil\n 23/11/2026 12:00\n\n\n Pemeriksaan                          Hasil            Satuan             Nilai rujukan                        Flag\n\n Leukosit                         12.500           /uL             4.000 - 10.000              H\n\n Hemoglobin                       13,4            g/dL            13,0 - 17,0\n\n Trombosit                       250.000         /uL             150.000 - 450.000\n\n Hematokrit                     40        %             39 - 50\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-LAB-001",
+      "Spesimen / waktu": "Darah vena / 23/11/2026 10:30",
+      "Waktu hasil": "23/11/2026 12:00"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T042_DOC-06_shadow.pdf": {
+    "source": "DOC-06_Master_A.pdf",
+    "condition": "shadow",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "shadow",
+        1
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 06\n\n\nLAPORAN HASIL RADIOLOGI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-RAD-001\n\nTanggal / jam\n 23/11/2026 13:00\n\nPemeriksaan\n Foto toraks\n\nIndikasi\n Batuk, demam, sesak; dugaan pneumonia.\n\nTeknik\n Proyeksi PA.\n\nHasil pemeriksaan\n Opasitas lapang paru kanan bawah; tidak ada efusi yang dicatat.\n\nKesimpulan\n Gambaran opasitas basal kanan pneumonia.\n\nDokter pembaca\n dr. Nanda Wicaksana, Sp.Rad\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-RAD-001",
+      "Tanggal / jam": "23/11/2026 13:00",
+      "Pemeriksaan": "Foto toraks",
+      "Indikasi": "Batuk, demam, sesak; dugaan pneumonia.",
+      "Teknik": "Proyeksi PA.",
+      "Hasil pemeriksaan": "Opasitas lapang paru kanan bawah; tidak ada efusi yang dicatat.",
+      "Kesimpulan": "Gambaran opasitas basal kanan pneumonia.",
+      "Dokter pembaca": "dr. Nanda Wicaksana, Sp.Rad"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T043_DOC-07_low_contrast.pdf": {
+    "source": "DOC-07_Master_A.pdf",
+    "condition": "low_contrast",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "contrast",
+        0.22
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 07\n\n\nRESEP OBAT\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. resep\n UJI-RX-001\n\nTanggal\n 23/11/2026\n\nAlergi\n Belum diketahui\n\n\n R/ Nama obat                       Kekuatan / bentuk           Jumlah               Aturan pakai\n\n OBAT-UJI-A                     500 mg / tablet             10 tablet             Tidak tercatat\n\n OBAT-UJI-B                     5 mg / tablet               5 tablet              Tidak tercatat\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. resep": "UJI-RX-001",
+      "Tanggal": "23/11/2026",
+      "Alergi": "Belum diketahui"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T044_DOC-08_blur_heavy.pdf": {
+    "source": "DOC-08_Master_A.pdf",
+    "condition": "blur_heavy",
+    "dpi_render": 150,
+    "operations": [
+      [
+        "blur",
+        4.0
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 08\n                  RINCIAN BILLING RAWAT INAP\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNo. billing                     UJI-BIL-001\n\nPeriode                       23-27/11/2026\n\nTanggal cetak                 27/11/2026\n\n\n\n Uraian                                      Qty        Harga (Rp)            Jumlah (Rp)\n\n Kamar rawat                             4          750.000               3.000.000\n\n Jasa medis                              4          400.000               1.600.000\n\n Laboratorium                             1          350.000              350.000\n\n Radiologi                                1          450.000              450.000\n\n Farmasi                                 1          1.200.000             1.200.000\n\n Tindakan                                1          750.000              750.000\n\n Administrasi                              1          500.000              500.000\n\n                                      TOTAL              7.850.000\n\nTotal biaya pelayanan, bukan tarif INA-CBG.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "No. billing": "UJI-BIL-001",
+      "Periode": "23-27/11/2026",
+      "Tanggal cetak": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T045_DOC-09_low_res.pdf": {
+    "source": "DOC-09_Master_A.pdf",
+    "condition": "low_res",
+    "dpi_render": 100,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nomor": "UJI-KWT-0001",
+      "Tanggal": "27/11/2026",
+      "Uraian": "Rincian biaya rawat inap",
+      "Nominal": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T046_DOC-10_blur.pdf": {
+    "source": "DOC-10_Master_A.pdf",
+    "condition": "blur",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "blur",
+        2.4
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-NOTA-001",
+      "Tanggal": "23/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "Layanan": "Laboratorium",
+      "Jumlah": "Rp350.000"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T047_DOC-11_low_res.pdf": {
+    "source": "DOC-11_Master_A.pdf",
+    "condition": "low_res",
+    "dpi_render": 72,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                         KLINIK TIRTA ARUNIKA\n                                         Form. 11\n                    SURAT RUJUKAN\n\n\n\nNo. rujukan                         UJI-RUJ-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nTanggal rujukan                       23/11/2026\n\nFaskes asal                                     Klinik Tirta Arunika\n\nFaskes tujuan                  RS Nusa Arunika\n\nPoli tujuan                             Penyakit dalam\n\nDiagnosis / kode                    Pneumonia - J18.9\n\nKeluhan                               Batuk, demam dan sesak\n\nAlasan rujukan                         Evaluasi pneumonia\n\nTindakan sebelum rujuk                Tidak tercatat\n\nDokter perujuk                               dr. Dimas Pranata\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. rujukan": "UJI-RUJ-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Tanggal rujukan": "23/11/2026",
+      "Faskes asal": "Klinik Tirta Arunika",
+      "Faskes tujuan": "RS Nusa Arunika",
+      "Poli tujuan": "Penyakit dalam",
+      "Diagnosis / kode": "Pneumonia - J18.9",
+      "Keluhan": "Batuk, demam dan sesak",
+      "Alasan rujukan": "Evaluasi pneumonia",
+      "Tindakan sebelum rujuk": "Tidak tercatat",
+      "Dokter perujuk": "dr. Dimas Pranata",
+      "Pengesahan": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T048_DOC-12_fade.pdf": {
+    "source": "DOC-12_Master_A.pdf",
+    "condition": "fade",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "fade",
+        0.72
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 12\n                           RINGKASAN DATA E-KLAIM\n\n\n\n ID episode                   UC-001                                           Cara keluar                     Pulang atas izin dokter\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis utama                 J18.9 - Pneumonia unspecified\n\n Nama pasien                    Rizky Aditya Pratama                                    Diagnosis sekunder               Tidak tercatat\n\n No. RM                       UJI-RM-0001                                         Prosedur                      Pengambilan darah, foto toraks, infus perifer\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                          Kode prosedur                   Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                             DPJP                                                  dr. Arief Mahendra, Sp.PD\n\n Jenis pelayanan                RITL / rawat inap                                                   Billing sumber                  Rp7.850.000\n\n Tanggal masuk                  23/11/2026                                     Kode grouper                 TIDAK DIHITUNG\n\n Tanggal keluar                   27/11/2026                                                       Tarif klaim                   TIDAK DIHITUNG\n\n Lama rawat                   4 malam                                                 Status pengiriman               Data rekaan; tidak diunggah\n\n\n\n\n\nHasil grouper dan tarif belum tersedia.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "ID episode": "UC-001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Jenis pelayanan": "RITL / rawat inap",
+      "Tanggal masuk": "23/11/2026",
+      "Tanggal keluar": "27/11/2026",
+      "Lama rawat": "4 malam",
+      "Cara keluar": "Pulang atas izin dokter",
+      "Diagnosis utama": "J18.9 - Pneumonia unspecified",
+      "Diagnosis sekunder": "Tidak tercatat",
+      "Prosedur": "Pengambilan darah, foto toraks, infus perifer",
+      "Kode prosedur": "Tidak ditetapkan",
+      "DPJP": "dr. Arief Mahendra, Sp.PD",
+      "Billing sumber": "Rp7.850.000",
+      "Kode grouper": "TIDAK DIHITUNG",
+      "Tarif klaim": "TIDAK DIHITUNG",
+      "Status pengiriman": "Data rekaan; tidak diunggah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T049_DOC-13_compression.pdf": {
+    "source": "DOC-13_Master_A.pdf",
+    "condition": "compression",
+    "dpi_render": 120,
+    "operations": [
+      [
+        "jpeg",
+        8
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 13\n\n               CHECKLIST KELENGKAPAN KLAIM RAWAT INAP\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nPasien                              Rizky Aditya Pratama\n\nNo. RM                           UJI-RM-0001\n\nNo. SEP                           UJI-SEP-0001\n\nTanggal masuk / keluar                23/11/2026 - 27/11/2026\n\n\nRincian pemeriksaan / pengajuan\n\n SEP                            Ada\n\n Resume medis                   Ada\n\n Laporan tindakan                 Ada\n\n Hasil pemeriksaan penunjang        Lab dan radiologi\n\n Surat perintah rawat inap           Ada\n\n Pernyataan tim antifraud            Ada\n\n Checklist RS                    Dokumen ini\n\n Luaran sistem klaim                  Representasi saja; tidak diunggah\n\n\nPetugas pemeriksa\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Tanggal masuk / keluar": "23/11/2026 - 27/11/2026",
+      "SEP": "Ada",
+      "Resume medis": "Ada",
+      "Laporan tindakan": "Ada",
+      "Hasil pemeriksaan penunjang": "Lab dan radiologi",
+      "Surat perintah rawat inap": "Ada",
+      "Pernyataan tim antifraud": "Ada",
+      "Checklist RS": "Dokumen ini",
+      "Luaran sistem klaim": "Representasi saja; tidak diunggah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T050_DOC-14_dark.pdf": {
+    "source": "DOC-14_Master_A.pdf",
+    "condition": "dark",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "dark",
+        0.45
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 14\n\n\nLAPORAN TINDAKAN MEDIS NONBEDAH\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. tindakan\n UJI-TD-001\n\nTanggal / jam\n 23/11/2026 11:00\n\nDiagnosis / indikasi\n Pneumonia J18.9; akses perifer untuk perawatan .\n\nJenis tindakan\n Pemasangan infus perifer\n\nPelaksana / pendamping\n Perawat R. Anindita / tidak dicatat\n\nUraian tindakan\n Pemasangan akses infus perifer tercatat.\n\nHasil / komplikasi\n Tindakan tercatat selesai; komplikasi tidak dicatat.\n\nEvaluasi / tindak lanjut\n Pemantauan selama rawat inap .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. tindakan": "UJI-TD-001",
+      "Tanggal / jam": "23/11/2026 11:00",
+      "Diagnosis / indikasi": "Pneumonia J18.9; akses perifer untuk perawatan .",
+      "Jenis tindakan": "Pemasangan infus perifer",
+      "Pelaksana / pendamping": "Perawat R. Anindita / tidak dicatat",
+      "Uraian tindakan": "Pemasangan akses infus perifer tercatat.",
+      "Hasil / komplikasi": "Tindakan tercatat selesai; komplikasi tidak dicatat.",
+      "Evaluasi / tindak lanjut": "Pemantauan selama rawat inap ."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T051_DOC-15_shadow.pdf": {
+    "source": "DOC-15_Master_A.pdf",
+    "condition": "shadow",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "shadow",
+        1
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 15\n\n            PERNYATAAN PEMERIKSAAN KLAIM TIM ANTIFRAUD\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor dokumen                     UJI-AF-0001\n\nTim pemeriksa                        Tim Kendali Mutu\n\nReferensi tim                         Tidak ada SK nyata\n\nJumlah episode                    1 rawat inap\n\nTujuan                              Pengujian OCR internal\n\n\nRincian pemeriksaan / pengajuan\n\n Ruang lingkup                      Pemeriksaan administratif berkas rawat inap.\n\n Hasil pemeriksaan                       Berkas contoh tersedia; tidak ada verifikasi klaim nyata.\n\n Catatan                             Pernyataan ini hanya menguji pembacaan teks dan field.\n\n\nKetua tim\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor dokumen": "UJI-AF-0001",
+      "Tim pemeriksa": "Tim Kendali Mutu",
+      "Referensi tim": "Tidak ada SK nyata",
+      "Jumlah episode": "1 rawat inap",
+      "Tujuan": "Pengujian OCR internal",
+      "Ruang lingkup": "Pemeriksaan administratif berkas rawat inap.",
+      "Hasil pemeriksaan": "Berkas contoh tersedia; tidak ada verifikasi klaim nyata.",
+      "Catatan": "Pernyataan ini hanya menguji pembacaan teks dan field."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T052_DOC-16_low_contrast.pdf": {
+    "source": "DOC-16_Master_A.pdf",
+    "condition": "low_contrast",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "contrast",
+        0.22
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 16\n\n                   SURAT PENGAJUAN KLAIM FKRTL\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-ADM-0001\n\nLampiran                         1 episode rawat inap\n\nPerihal                            Pengajuan klaim rawat inap\n\nTujuan                                 Unit administrasi klaim\n\n\nRincian pemeriksaan / pengajuan\n\n Rawat jalan                       0 kasus\n\n Rawat inap                        1 kasus\n\n Jumlah paket berkas                1\n\n Data elektronik                     Contoh offline; tidak dikirim\n\n Nominal contoh OCR                Rp7.850.000 (bukan nilai klaim)\n\n Keterangan                           Surat ini tidak mengajukan pembayaran apa pun.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor surat": "UJI-ADM-0001",
+      "Lampiran": "1 episode rawat inap",
+      "Perihal": "Pengajuan klaim rawat inap",
+      "Tujuan": "Unit administrasi klaim",
+      "Rawat jalan": "0 kasus",
+      "Rawat inap": "1 kasus",
+      "Jumlah paket berkas": "1",
+      "Data elektronik": "Contoh offline; tidak dikirim",
+      "Nominal contoh OCR": "Rp7.850.000 (bukan nilai klaim)",
+      "Keterangan": "Surat ini tidak mengajukan pembayaran apa pun."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T053_DOC-17_blur_heavy.pdf": {
+    "source": "DOC-17_Master_A.pdf",
+    "condition": "blur_heavy",
+    "dpi_render": 150,
+    "operations": [
+      [
+        "blur",
+        4.0
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 17\n                KUITANSI PENGAJUAN KLAIM FKRTL\n\n\n\nNomor                     UJI-ADM-KWT-001\n\nTanggal                      28/11/2026\n\nPeriode                    November 2026\n\nPemberi / pihak pembayar     Penjamin JKN\n\nPenerima               RS Nusa Arunika\n\nUraian                          Nominal belum ditetapkan sebagai nilai klaim\n\nNominal contoh              Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nArea meterai: belum dibubuhi\n\nTidak ada meterai asli, tanda tangan asli atau transaksi nyata.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-ADM-KWT-001",
+      "Tanggal": "28/11/2026",
+      "Periode": "November 2026",
+      "Pemberi / pihak pembayar": "Penjamin JKN",
+      "Penerima": "RS Nusa Arunika",
+      "Uraian": "Nominal belum ditetapkan sebagai nilai klaim",
+      "Nominal contoh": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T054_DOC-18_low_res.pdf": {
+    "source": "DOC-18_Master_A.pdf",
+    "condition": "low_res",
+    "dpi_render": 100,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 18\n\n             SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-SPTJM-0001\n\nNama pejabat                      Rendra Mahardika\n\nJabatan                            Pimpinan fasilitas\n\nLingkup                          1 episode rawat inap UC-001\n\n\nRincian pemeriksaan / pengajuan\n\n Pernyataan                         Data pengajuan belum disahkan.\n\n Tanggung jawab                    Contoh struktur pernyataan; tidak menimbulkan kewajiban hukum atau hak\n                                    pembayaran.\n\n Pengesahan                          Tidak ada meterai atau tanda tangan yang sah.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Fasilitas": "RS Nusa Arunika",
+      "Periode pelayanan": "November 2026",
+      "Tanggal dokumen": "28/11/2026",
+      "Nomor surat": "UJI-SPTJM-0001",
+      "Nama pejabat": "Rendra Mahardika",
+      "Jabatan": "Pimpinan fasilitas",
+      "Lingkup": "1 episode rawat inap UC-001",
+      "Pernyataan": "Data pengajuan belum disahkan.",
+      "Tanggung jawab": "Contoh struktur pernyataan; tidak menimbulkan kewajiban hukum atau hak pembayaran.",
+      "Pengesahan": "Tidak ada meterai atau tanda tangan yang sah."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T055_DOC-09_tanggal_kosong.pdf": {
+    "source": "DOC-09_Master_A.pdf",
+    "condition": "tanggal_kosong",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "27/11/2026"
+    ],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nomor": "UJI-KWT-0001",
+      "Tanggal": "27/11/2026",
+      "Uraian": "Rincian biaya rawat inap",
+      "Nominal": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T056_DOC-09_tanggal_tertutup.pdf": {
+    "source": "DOC-09_Master_A.pdf",
+    "condition": "tanggal_tertutup",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "27/11/2026"
+    ],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nomor": "UJI-KWT-0001",
+      "Tanggal": "27/11/2026",
+      "Uraian": "Rincian biaya rawat inap",
+      "Nominal": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T057_DOC-10_tanggal_tertutup.pdf": {
+    "source": "DOC-10_Master_A.pdf",
+    "condition": "tanggal_tertutup",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "23/11/2026"
+    ],
+    "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n\n\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-NOTA-001",
+      "Tanggal": "23/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "Layanan": "Laboratorium",
+      "Jumlah": "Rp350.000"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T058_DOC-10_nominal_kosong.pdf": {
+    "source": "DOC-10_Master_A.pdf",
+    "condition": "nominal_kosong",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "Rp350.000"
+    ],
+    "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\n\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-NOTA-001",
+      "Tanggal": "23/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "Layanan": "Laboratorium",
+      "Jumlah": "Rp350.000"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T059_DOC-09_nominal_tertutup.pdf": {
+    "source": "DOC-09_Master_A.pdf",
+    "condition": "nominal_tertutup",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "Rp7.850.000"
+    ],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nomor": "UJI-KWT-0001",
+      "Tanggal": "27/11/2026",
+      "Uraian": "Rincian biaya rawat inap",
+      "Nominal": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T060_DOC-03_diagnosis_kosong.pdf": {
+    "source": "DOC-03_Master_A.pdf",
+    "condition": "diagnosis_kosong",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "Pneumonia unspecified - J18.9"
+    ],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "Alasan rawat / anamnesis": "Batuk, demam dan sesak; observasi rawat inap.",
+      "Riwayat penyakit / alergi": "Tidak tercatat; status alergi belum diketahui.",
+      "Pemeriksaan fisik": "Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.",
+      "Penunjang": "Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.",
+      "Diagnosis awal": "Pneumonia",
+      "Diagnosis akhir utama": "Pneumonia unspecified - J18.9",
+      "Diagnosis sekunder": "Tidak tercatat.",
+      "Tindakan / prosedur": "Pengambilan darah, foto toraks, pemasangan infus perifer.",
+      "Terapi / perjalanan": "Terapi suportif  dan observasi; keluhan berkurang.",
+      "Komplikasi / konsultasi": "Tidak tercatat.",
+      "Kondisi / cara keluar": "Membaik; pulang atas izin dokter.",
+      "Obat pulang": "Tidak ditetapkan.",
+      "Tindak lanjut": "Kontrol 04/12/2026."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T061_DOC-01_nomor_sep_tertutup.pdf": {
+    "source": "DOC-01_Master_A.pdf",
+    "condition": "nomor_sep_tertutup",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "UJI-SEP-0001"
+    ],
+    "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 01\n                             SURAT ELIGIBILITAS PESERTA\n\n\n\n No. SEP                                                                                Diagnosis awal                Pneumonia - J18.9\n\n Tgl. SEP                        23/11/2026                                          No. registrasi                  UJI-REG-0001\n\n Nama pasien                    Rizky Aditya Pratama                                   Peserta                         Tidak tercatat\n\n No. RM                       UJI-RM-0001                                             Jenis rawat                   Rawat inap\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                                 Jenis kunjungan                  Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                                             Poli perujuk                      Tidak ditetapkan\n\n Tanggal lahir                     Tidak ditetapkan                                       Kelas hak                        Tidak ditetapkan\n\n No. telepon                      Tidak ditetapkan                                       Kelas rawat                      Tidak ditetapkan\n\n Sub/spesialis                     Penyakit dalam                                      Penjamin                   JKN\n\n Dokter                                                dr. Arief Mahendra, Sp.PD                                      Catatan                        Episode UC-001\n\n Faskes perujuk                         Klinik Tirta Arunika                                   Pengesahan peserta/keluarga     ________________\n\n No. rujukan                    UJI-RUJ-0001\n\n\n\n\n\nStatus penerbitan: belum terverifikasi.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "No. SEP": "UJI-SEP-0001",
+      "Tgl. SEP": "23/11/2026",
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. kartu": "UJI-JKN-0001 (tidak aktif)",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "Tanggal lahir": "Tidak ditetapkan",
+      "No. telepon": "Tidak ditetapkan",
+      "Sub/spesialis": "Penyakit dalam",
+      "Dokter": "dr. Arief Mahendra, Sp.PD",
+      "Faskes perujuk": "Klinik Tirta Arunika",
+      "No. rujukan": "UJI-RUJ-0001",
+      "Diagnosis awal": "Pneumonia - J18.9",
+      "No. registrasi": "UJI-REG-0001",
+      "Peserta": "Tidak tercatat",
+      "Jenis rawat": "Rawat inap",
+      "Jenis kunjungan": "Tidak ditetapkan",
+      "Poli perujuk": "Tidak ditetapkan",
+      "Kelas hak": "Tidak ditetapkan",
+      "Kelas rawat": "Tidak ditetapkan",
+      "Penjamin": "JKN",
+      "Catatan": "Episode UC-001",
+      "Pengesahan peserta/keluarga": "________________"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T062_DOC-08_nama_tertutup.pdf": {
+    "source": "DOC-08_Master_A.pdf",
+    "condition": "nama_tertutup",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "Rizky Aditya Pratama"
+    ],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 08\n                  RINCIAN BILLING RAWAT INAP\n\n\n\nPasien\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNo. billing                     UJI-BIL-001\n\nPeriode                       23-27/11/2026\n\nTanggal cetak                 27/11/2026\n\n\n\n Uraian                                      Qty        Harga (Rp)            Jumlah (Rp)\n\n Kamar rawat                             4          750.000               3.000.000\n\n Jasa medis                              4          400.000               1.600.000\n\n Laboratorium                             1          350.000              350.000\n\n Radiologi                                1          450.000              450.000\n\n Farmasi                                 1          1.200.000             1.200.000\n\n Tindakan                                1          750.000              750.000\n\n Administrasi                              1          500.000              500.000\n\n                                      TOTAL              7.850.000\n\nTotal biaya pelayanan, bukan tarif INA-CBG.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "No. billing": "UJI-BIL-001",
+      "Periode": "23-27/11/2026",
+      "Tanggal cetak": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T063_DOC-05_hasil_lab_tertutup.pdf": {
+    "source": "DOC-05_Master_A.pdf",
+    "condition": "hasil_lab_tertutup",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "12.500"
+    ],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 05\n\n\nHASIL PEMERIKSAAN LABORATORIUM\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-LAB-001\n\nSpesimen / waktu\n Darah vena / 23/11/2026 10:30\n\nWaktu hasil\n 23/11/2026 12:00\n\n\n Pemeriksaan                          Hasil            Satuan             Nilai rujukan                        Flag\n\n Leukosit                                             /uL             4.000 - 10.000              H\n\n Hemoglobin                       13,4            g/dL            13,0 - 17,0\n\n Trombosit                       250.000         /uL             150.000 - 450.000\n\n Hematokrit                     40        %             39 - 50\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-LAB-001",
+      "Spesimen / waktu": "Darah vena / 23/11/2026 10:30",
+      "Waktu hasil": "23/11/2026 12:00"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T064_DOC-07_tanggal_kosong.pdf": {
+    "source": "DOC-07_Master_A.pdf",
+    "condition": "tanggal_kosong",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [
+      "23/11/2026"
+    ],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 07\n\n\nRESEP OBAT\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n                                                  27/11/2026\n\nNo. resep\n UJI-RX-001\n\nTanggal\n\n\nAlergi\n Belum diketahui\n\n\n R/ Nama obat                       Kekuatan / bentuk           Jumlah               Aturan pakai\n\n OBAT-UJI-A                     500 mg / tablet             10 tablet             Tidak tercatat\n\n OBAT-UJI-B                     5 mg / tablet               5 tablet              Tidak tercatat\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal:\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. resep": "UJI-RX-001",
+      "Tanggal": "23/11/2026",
+      "Alergi": "Belum diketahui"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T065_DOC-09_form_kosong_scan.pdf": {
+    "source": "DOC-09_Blanko.pdf",
+    "condition": "form_kosong_scan",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien\n\nNo. RM\n\nNo. SEP\n\nNomor\n\nTanggal\n\nUraian\n\nNominal\n\nTerbilang\n\nPetugas / pengesahan: __________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": null,
+      "No. RM": null,
+      "No. SEP": null,
+      "Nomor": null,
+      "Tanggal": null,
+      "Uraian": null,
+      "Nominal": null,
+      "Terbilang": null
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T066_DOC-10_form_kosong_scan.pdf": {
+    "source": "DOC-10_Blanko.pdf",
+    "condition": "form_kosong_scan",
+    "dpi_render": 180,
+    "operations": [],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\n\n\nTanggal\n\n\nPasien\n\n\nLayanan\n\n\nJumlah\n\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": null,
+      "Tanggal": null,
+      "Pasien": null,
+      "Layanan": null,
+      "Jumlah": null
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T067_DOC-09_rot180_blur.pdf": {
+    "source": "DOC-09_Master_A.pdf",
+    "condition": "rot180_blur",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "rotate",
+        180
+      ],
+      [
+        "blur",
+        2
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "Nomor": "UJI-KWT-0001",
+      "Tanggal": "27/11/2026",
+      "Uraian": "Rincian biaya rawat inap",
+      "Nominal": "Rp7.850.000",
+      "Terbilang": "Tujuh juta delapan ratus lima puluh ribu rupiah"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T068_DOC-10_pudar_kompresi.pdf": {
+    "source": "DOC-10_Master_A.pdf",
+    "condition": "pudar_kompresi",
+    "dpi_render": 120,
+    "operations": [
+      [
+        "fade",
+        0.7
+      ],
+      [
+        "jpeg",
+        10
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nomor": "UJI-NOTA-001",
+      "Tanggal": "23/11/2026",
+      "Pasien": "Rizky Aditya Pratama",
+      "Layanan": "Laboratorium",
+      "Jumlah": "Rp350.000"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T069_DOC-03_miring_lowres.pdf": {
+    "source": "DOC-03_Master_A.pdf",
+    "condition": "miring_lowres",
+    "dpi_render": 100,
+    "operations": [
+      [
+        "rotate",
+        15
+      ],
+      [
+        "blur",
+        1
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n Pneumonia unspecified - J18.9\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "Alasan rawat / anamnesis": "Batuk, demam dan sesak; observasi rawat inap.",
+      "Riwayat penyakit / alergi": "Tidak tercatat; status alergi belum diketahui.",
+      "Pemeriksaan fisik": "Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.",
+      "Penunjang": "Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.",
+      "Diagnosis awal": "Pneumonia",
+      "Diagnosis akhir utama": "Pneumonia unspecified - J18.9",
+      "Diagnosis sekunder": "Tidak tercatat.",
+      "Tindakan / prosedur": "Pengambilan darah, foto toraks, pemasangan infus perifer.",
+      "Terapi / perjalanan": "Terapi suportif  dan observasi; keluhan berkurang.",
+      "Komplikasi / konsultasi": "Tidak tercatat.",
+      "Kondisi / cara keluar": "Membaik; pulang atas izin dokter.",
+      "Obat pulang": "Tidak ditetapkan.",
+      "Tindak lanjut": "Kontrol 04/12/2026."
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T070_DOC-05_shadow_blur.pdf": {
+    "source": "DOC-05_Master_A.pdf",
+    "condition": "shadow_blur",
+    "dpi_render": 180,
+    "operations": [
+      [
+        "shadow",
+        1
+      ],
+      [
+        "blur",
+        2
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 05\n\n\nHASIL PEMERIKSAAN LABORATORIUM\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-LAB-001\n\nSpesimen / waktu\n Darah vena / 23/11/2026 10:30\n\nWaktu hasil\n 23/11/2026 12:00\n\n\n Pemeriksaan                          Hasil            Satuan             Nilai rujukan                        Flag\n\n Leukosit                         12.500           /uL             4.000 - 10.000              H\n\n Hemoglobin                       13,4            g/dL            13,0 - 17,0\n\n Trombosit                       250.000         /uL             150.000 - 450.000\n\n Hematokrit                     40        %             39 - 50\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. pemeriksaan": "UJI-LAB-001",
+      "Spesimen / waktu": "Darah vena / 23/11/2026 10:30",
+      "Waktu hasil": "23/11/2026 12:00"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T071_DOC-08_rot90_kontras.pdf": {
+    "source": "DOC-08_Master_A.pdf",
+    "condition": "rot90_kontras",
+    "dpi_render": 150,
+    "operations": [
+      [
+        "rotate",
+        90
+      ],
+      [
+        "contrast",
+        0.3
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 08\n                  RINCIAN BILLING RAWAT INAP\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNo. billing                     UJI-BIL-001\n\nPeriode                       23-27/11/2026\n\nTanggal cetak                 27/11/2026\n\n\n\n Uraian                                      Qty        Harga (Rp)            Jumlah (Rp)\n\n Kamar rawat                             4          750.000               3.000.000\n\n Jasa medis                              4          400.000               1.600.000\n\n Laboratorium                             1          350.000              350.000\n\n Radiologi                                1          450.000              450.000\n\n Farmasi                                 1          1.200.000             1.200.000\n\n Tindakan                                1          750.000              750.000\n\n Administrasi                              1          500.000              500.000\n\n                                      TOTAL              7.850.000\n\nTotal biaya pelayanan, bukan tarif INA-CBG.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "No. SEP": "UJI-SEP-0001",
+      "No. billing": "UJI-BIL-001",
+      "Periode": "23-27/11/2026",
+      "Tanggal cetak": "27/11/2026"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T072_DOC-07_gelap_blur.pdf": {
+    "source": "DOC-07_Master_A.pdf",
+    "condition": "gelap_blur",
+    "dpi_render": 150,
+    "operations": [
+      [
+        "dark",
+        0.5
+      ],
+      [
+        "blur",
+        2
+      ]
+    ],
+    "removed_text_occurrences": [],
+    "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 07\n\n\nRESEP OBAT\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. resep\n UJI-RX-001\n\nTanggal\n 23/11/2026\n\nAlergi\n Belum diketahui\n\n\n R/ Nama obat                       Kekuatan / bentuk           Jumlah               Aturan pakai\n\n OBAT-UJI-A                     500 mg / tablet             10 tablet             Tidak tercatat\n\n OBAT-UJI-B                     5 mg / tablet               5 tablet              Tidak tercatat\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM",
+    "source_fields": {
+      "Nama pasien": "Rizky Aditya Pratama",
+      "No. RM": "UJI-RM-0001",
+      "Usia / jenis kelamin": "45 tahun / laki-laki",
+      "No. SEP": "UJI-SEP-0001",
+      "Masuk": "23/11/2026",
+      "Keluar": "27/11/2026",
+      "No. resep": "UJI-RX-001",
+      "Tanggal": "23/11/2026",
+      "Alergi": "Belum diketahui"
+    },
+    "note": "Reference text is source content after intentional removal, before image degradation. Actual legibility is not certified; do not infer hidden text. Source fields are contextual, not expected extracted values for masked fields."
+  },
+  "T073_paket_scan.pdf": {
+    "condition": "paket_scan",
+    "pages": [
+      {
+        "source": "DOC-01_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 01\n                             SURAT ELIGIBILITAS PESERTA\n\n\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis awal                Pneumonia - J18.9\n\n Tgl. SEP                        23/11/2026                                          No. registrasi                  UJI-REG-0001\n\n Nama pasien                    Rizky Aditya Pratama                                   Peserta                         Tidak tercatat\n\n No. RM                       UJI-RM-0001                                             Jenis rawat                   Rawat inap\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                                 Jenis kunjungan                  Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                                             Poli perujuk                      Tidak ditetapkan\n\n Tanggal lahir                     Tidak ditetapkan                                       Kelas hak                        Tidak ditetapkan\n\n No. telepon                      Tidak ditetapkan                                       Kelas rawat                      Tidak ditetapkan\n\n Sub/spesialis                     Penyakit dalam                                      Penjamin                   JKN\n\n Dokter                                                dr. Arief Mahendra, Sp.PD                                      Catatan                        Episode UC-001\n\n Faskes perujuk                         Klinik Tirta Arunika                                   Pengesahan peserta/keluarga     ________________\n\n No. rujukan                    UJI-RUJ-0001\n\n\n\n\n\nStatus penerbitan: belum terverifikasi.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-02_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                RS NUSA ARUNIKA\n                                         Form. 02\n               SURAT PERINTAH RAWAT INAP\n\n\n\nNo. surat                            UJI-SPRI-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nNo. SEP terkait                      UJI-SEP-0001\n\nTanggal / jam                         23/11/2026 / 10.00\n\nTanggal rencana masuk               23/11/2026\n\nJenis kontrol                      SPRI\n\nUnit tujuan                       Ruang rawat inap\n\nPoli / spesialis                         Penyakit dalam\n\nIndikasi                            Pneumonia; observasi rawat inap\n\nDiagnosis                             J18.9\n\nDokter                                                          dr. Arief Mahendra, Sp.PD\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-03_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n Pneumonia unspecified - J18.9\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-05_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 05\n\n\nHASIL PEMERIKSAAN LABORATORIUM\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-LAB-001\n\nSpesimen / waktu\n Darah vena / 23/11/2026 10:30\n\nWaktu hasil\n 23/11/2026 12:00\n\n\n Pemeriksaan                          Hasil            Satuan             Nilai rujukan                        Flag\n\n Leukosit                         12.500           /uL             4.000 - 10.000              H\n\n Hemoglobin                       13,4            g/dL            13,0 - 17,0\n\n Trombosit                       250.000         /uL             150.000 - 450.000\n\n Hematokrit                     40        %             39 - 50\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-06_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 06\n\n\nLAPORAN HASIL RADIOLOGI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-RAD-001\n\nTanggal / jam\n 23/11/2026 13:00\n\nPemeriksaan\n Foto toraks\n\nIndikasi\n Batuk, demam, sesak; dugaan pneumonia.\n\nTeknik\n Proyeksi PA.\n\nHasil pemeriksaan\n Opasitas lapang paru kanan bawah; tidak ada efusi yang dicatat.\n\nKesimpulan\n Gambaran opasitas basal kanan pneumonia.\n\nDokter pembaca\n dr. Nanda Wicaksana, Sp.Rad\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-07_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 07\n\n\nRESEP OBAT\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. resep\n UJI-RX-001\n\nTanggal\n 23/11/2026\n\nAlergi\n Belum diketahui\n\n\n R/ Nama obat                       Kekuatan / bentuk           Jumlah               Aturan pakai\n\n OBAT-UJI-A                     500 mg / tablet             10 tablet             Tidak tercatat\n\n OBAT-UJI-B                     5 mg / tablet               5 tablet              Tidak tercatat\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-08_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 08\n                  RINCIAN BILLING RAWAT INAP\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNo. billing                     UJI-BIL-001\n\nPeriode                       23-27/11/2026\n\nTanggal cetak                 27/11/2026\n\n\n\n Uraian                                      Qty        Harga (Rp)            Jumlah (Rp)\n\n Kamar rawat                             4          750.000               3.000.000\n\n Jasa medis                              4          400.000               1.600.000\n\n Laboratorium                             1          350.000              350.000\n\n Radiologi                                1          450.000              450.000\n\n Farmasi                                 1          1.200.000             1.200.000\n\n Tindakan                                1          750.000              750.000\n\n Administrasi                              1          500.000              500.000\n\n                                      TOTAL              7.850.000\n\nTotal biaya pelayanan, bukan tarif INA-CBG.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-09_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-10_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-11_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                         KLINIK TIRTA ARUNIKA\n                                         Form. 11\n                    SURAT RUJUKAN\n\n\n\nNo. rujukan                         UJI-RUJ-0001\n\nNama pasien                          Rizky Aditya Pratama\n\nNo. RM                            UJI-RM-0001\n\nNo. kartu                           UJI-JKN-0001 (tidak aktif)\n\nUsia / jenis kelamin                  45 tahun / laki-laki\n\nTanggal rujukan                       23/11/2026\n\nFaskes asal                                     Klinik Tirta Arunika\n\nFaskes tujuan                  RS Nusa Arunika\n\nPoli tujuan                             Penyakit dalam\n\nDiagnosis / kode                    Pneumonia - J18.9\n\nKeluhan                               Batuk, demam dan sesak\n\nAlasan rujukan                         Evaluasi pneumonia\n\nTindakan sebelum rujuk                Tidak tercatat\n\nDokter perujuk                               dr. Dimas Pranata\n\nPengesahan                                      ________________\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-12_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 12\n                           RINGKASAN DATA E-KLAIM\n\n\n\n ID episode                   UC-001                                           Cara keluar                     Pulang atas izin dokter\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis utama                 J18.9 - Pneumonia unspecified\n\n Nama pasien                    Rizky Aditya Pratama                                    Diagnosis sekunder               Tidak tercatat\n\n No. RM                       UJI-RM-0001                                         Prosedur                      Pengambilan darah, foto toraks, infus perifer\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                          Kode prosedur                   Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                             DPJP                                                  dr. Arief Mahendra, Sp.PD\n\n Jenis pelayanan                RITL / rawat inap                                                   Billing sumber                  Rp7.850.000\n\n Tanggal masuk                  23/11/2026                                     Kode grouper                 TIDAK DIHITUNG\n\n Tanggal keluar                   27/11/2026                                                       Tarif klaim                   TIDAK DIHITUNG\n\n Lama rawat                   4 malam                                                 Status pengiriman               Data rekaan; tidak diunggah\n\n\n\n\n\nHasil grouper dan tarif belum tersedia.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-13_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 13\n\n               CHECKLIST KELENGKAPAN KLAIM RAWAT INAP\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nPasien                              Rizky Aditya Pratama\n\nNo. RM                           UJI-RM-0001\n\nNo. SEP                           UJI-SEP-0001\n\nTanggal masuk / keluar                23/11/2026 - 27/11/2026\n\n\nRincian pemeriksaan / pengajuan\n\n SEP                            Ada\n\n Resume medis                   Ada\n\n Laporan tindakan                 Ada\n\n Hasil pemeriksaan penunjang        Lab dan radiologi\n\n Surat perintah rawat inap           Ada\n\n Pernyataan tim antifraud            Ada\n\n Checklist RS                    Dokumen ini\n\n Luaran sistem klaim                  Representasi saja; tidak diunggah\n\n\nPetugas pemeriksa\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-14_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 14\n\n\nLAPORAN TINDAKAN MEDIS NONBEDAH\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. tindakan\n UJI-TD-001\n\nTanggal / jam\n 23/11/2026 11:00\n\nDiagnosis / indikasi\n Pneumonia J18.9; akses perifer untuk perawatan .\n\nJenis tindakan\n Pemasangan infus perifer\n\nPelaksana / pendamping\n Perawat R. Anindita / tidak dicatat\n\nUraian tindakan\n Pemasangan akses infus perifer tercatat.\n\nHasil / komplikasi\n Tindakan tercatat selesai; komplikasi tidak dicatat.\n\nEvaluasi / tindak lanjut\n Pemantauan selama rawat inap .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-15_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 15\n\n            PERNYATAAN PEMERIKSAAN KLAIM TIM ANTIFRAUD\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor dokumen                     UJI-AF-0001\n\nTim pemeriksa                        Tim Kendali Mutu\n\nReferensi tim                         Tidak ada SK nyata\n\nJumlah episode                    1 rawat inap\n\nTujuan                              Pengujian OCR internal\n\n\nRincian pemeriksaan / pengajuan\n\n Ruang lingkup                      Pemeriksaan administratif berkas rawat inap.\n\n Hasil pemeriksaan                       Berkas contoh tersedia; tidak ada verifikasi klaim nyata.\n\n Catatan                             Pernyataan ini hanya menguji pembacaan teks dan field.\n\n\nKetua tim\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-16_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 16\n\n                   SURAT PENGAJUAN KLAIM FKRTL\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-ADM-0001\n\nLampiran                         1 episode rawat inap\n\nPerihal                            Pengajuan klaim rawat inap\n\nTujuan                                 Unit administrasi klaim\n\n\nRincian pemeriksaan / pengajuan\n\n Rawat jalan                       0 kasus\n\n Rawat inap                        1 kasus\n\n Jumlah paket berkas                1\n\n Data elektronik                     Contoh offline; tidak dikirim\n\n Nominal contoh OCR                Rp7.850.000 (bukan nilai klaim)\n\n Keterangan                           Surat ini tidak mengajukan pembayaran apa pun.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-17_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 17\n                KUITANSI PENGAJUAN KLAIM FKRTL\n\n\n\nNomor                     UJI-ADM-KWT-001\n\nTanggal                      28/11/2026\n\nPeriode                    November 2026\n\nPemberi / pihak pembayar     Penjamin JKN\n\nPenerima               RS Nusa Arunika\n\nUraian                          Nominal belum ditetapkan sebagai nilai klaim\n\nNominal contoh              Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nArea meterai: belum dibubuhi\n\nTidak ada meterai asli, tanda tangan asli atau transaksi nyata.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-18_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 18\n\n             SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK\n\nFasilitas                    RS Nusa Arunika\n\nPeriode pelayanan                 November 2026\n\nTanggal dokumen                    28/11/2026\n\nNomor surat                       UJI-SPTJM-0001\n\nNama pejabat                      Rendra Mahardika\n\nJabatan                            Pimpinan fasilitas\n\nLingkup                          1 episode rawat inap UC-001\n\n\nRincian pemeriksaan / pengajuan\n\n Pernyataan                         Data pengajuan belum disahkan.\n\n Tanggung jawab                    Contoh struktur pernyataan; tidak menimbulkan kewajiban hukum atau hak\n                                    pembayaran.\n\n Pengesahan                          Tidak ada meterai atau tanda tangan yang sah.\n\n\nPimpinan fasilitas\n\n________________\n\nMeterai: tidak digunakan (dokumen pengujian).\n\n\n\n\n\n                        DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-04_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 04\n\n\nCATATAN PERKEMBANGAN PASIEN TERINTEGRASI\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\n\n Tanggal / jam             Profesi        S / O / A / P                                                            Verifikasi\n\n 23/11/2026 10:00       Dokter           S: Batuk, demam, sesak. O: Suhu 38,2 C; RR 24/menit. A:   AM\n                                     Pneumonia. P: Pemeriksaan penunjang dan observasi\n                                                                       .\n\n 25/11/2026 09:00       Perawat         S: Keluhan berkurang. O: Observasi dilakukan. A:         RA\n                                   Perkembangan membaik. P: Lanjut pemantauan .\n\n 27/11/2026 09:00       Dokter           S: Keluhan membaik. O: Evaluasi akhir. A: Pneumonia J18.9.  AM\n                                          P: Pulang dan kontrol .\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      }
+    ]
+  },
+  "T074_paket_rotasi.pdf": {
+    "condition": "paket_rotasi",
+    "pages": [
+      {
+        "source": "DOC-01_Master_A.pdf",
+        "operations": [
+          [
+            "rotate",
+            0
+          ]
+        ],
+        "reference_text_before_degradation": "                           RS NUSA ARUNIKA\n                                                                    Form. 01\n                             SURAT ELIGIBILITAS PESERTA\n\n\n\n No. SEP                       UJI-SEP-0001                                          Diagnosis awal                Pneumonia - J18.9\n\n Tgl. SEP                        23/11/2026                                          No. registrasi                  UJI-REG-0001\n\n Nama pasien                    Rizky Aditya Pratama                                   Peserta                         Tidak tercatat\n\n No. RM                       UJI-RM-0001                                             Jenis rawat                   Rawat inap\n\n No. kartu                       UJI-JKN-0001 (tidak aktif)                                 Jenis kunjungan                  Tidak ditetapkan\n\n Usia / jenis kelamin             45 tahun / laki-laki                                             Poli perujuk                      Tidak ditetapkan\n\n Tanggal lahir                     Tidak ditetapkan                                       Kelas hak                        Tidak ditetapkan\n\n No. telepon                      Tidak ditetapkan                                       Kelas rawat                      Tidak ditetapkan\n\n Sub/spesialis                     Penyakit dalam                                      Penjamin                   JKN\n\n Dokter                                                dr. Arief Mahendra, Sp.PD                                      Catatan                        Episode UC-001\n\n Faskes perujuk                         Klinik Tirta Arunika                                   Pengesahan peserta/keluarga     ________________\n\n No. rujukan                    UJI-RUJ-0001\n\n\n\n\n\nStatus penerbitan: belum terverifikasi.\n\n\n\n                                               DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-03_Master_A.pdf",
+        "operations": [
+          [
+            "rotate",
+            90
+          ]
+        ],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n Pneumonia unspecified - J18.9\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-08_Master_A.pdf",
+        "operations": [
+          [
+            "rotate",
+            180
+          ]
+        ],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 08\n                  RINCIAN BILLING RAWAT INAP\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNo. billing                     UJI-BIL-001\n\nPeriode                       23-27/11/2026\n\nTanggal cetak                 27/11/2026\n\n\n\n Uraian                                      Qty        Harga (Rp)            Jumlah (Rp)\n\n Kamar rawat                             4          750.000               3.000.000\n\n Jasa medis                              4          400.000               1.600.000\n\n Laboratorium                             1          350.000              350.000\n\n Radiologi                                1          450.000              450.000\n\n Farmasi                                 1          1.200.000             1.200.000\n\n Tindakan                                1          750.000              750.000\n\n Administrasi                              1          500.000              500.000\n\n                                      TOTAL              7.850.000\n\nTotal biaya pelayanan, bukan tarif INA-CBG.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-09_Master_A.pdf",
+        "operations": [
+          [
+            "rotate",
+            270
+          ]
+        ],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-10_Master_A.pdf",
+        "operations": [
+          [
+            "rotate",
+            0
+          ]
+        ],
+        "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      }
+    ]
+  },
+  "T075_paket_halaman_kosong.pdf": {
+    "condition": "paket_halaman_kosong",
+    "pages": [
+      {
+        "source": "DOC-03_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 03\n\n\nRESUME MEDIS RAWAT INAP\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nAlasan rawat / anamnesis\n Batuk, demam dan sesak; observasi rawat inap.\n\nRiwayat penyakit / alergi\n Tidak tercatat; status alergi belum diketahui.\n\nPemeriksaan fisik\n Suhu 38,2 C; frekuensi napas 24/menit; ronki basal kanan.\n\nPenunjang\n Leukosit 12.500 /uL; Hb 13,4 g/dL. Foto toraks: opasitas basal kanan.\n\nDiagnosis awal\n Pneumonia\n\nDiagnosis akhir utama\n Pneumonia unspecified - J18.9\n\nDiagnosis sekunder\n Tidak tercatat.\n\nTindakan / prosedur\n Pengambilan darah, foto toraks, pemasangan infus perifer.\n\nTerapi / perjalanan\n Terapi suportif dan observasi; keluhan berkurang.\n\nKomplikasi / konsultasi\n Tidak tercatat.\n\nKondisi / cara keluar\n Membaik; pulang atas izin dokter.\n\nObat pulang\n Tidak ditetapkan.\n\nTindak lanjut\n Kontrol 04/12/2026.\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 27/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": null,
+        "reference_text_before_degradation": ""
+      },
+      {
+        "source": "DOC-05_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 05\n\n\nHASIL PEMERIKSAAN LABORATORIUM\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. pemeriksaan\n UJI-LAB-001\n\nSpesimen / waktu\n Darah vena / 23/11/2026 10:30\n\nWaktu hasil\n 23/11/2026 12:00\n\n\n Pemeriksaan                          Hasil            Satuan             Nilai rujukan                        Flag\n\n Leukosit                         12.500           /uL             4.000 - 10.000              H\n\n Hemoglobin                       13,4            g/dL            13,0 - 17,0\n\n Trombosit                       250.000         /uL             150.000 - 450.000\n\n Hematokrit                     40        %             39 - 50\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-07_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "RS NUSA ARUNIKA\nForm. 07\n\n\nRESEP OBAT\n\n\nNama pasien                                               No. RM\nRizky Aditya Pratama                             UJI-RM-0001\n\nUsia / jenis kelamin                                          No. SEP\n45 tahun / laki-laki                                UJI-SEP-0001\n\nMasuk                                                       Keluar\n23/11/2026                                        27/11/2026\n\nNo. resep\n UJI-RX-001\n\nTanggal\n 23/11/2026\n\nAlergi\n Belum diketahui\n\n\n R/ Nama obat                       Kekuatan / bentuk           Jumlah               Aturan pakai\n\n OBAT-UJI-A                     500 mg / tablet             10 tablet             Tidak tercatat\n\n OBAT-UJI-B                     5 mg / tablet               5 tablet              Tidak tercatat\n\n\n\n\n\nPetugas / pengesahan: dr. Arief Mahendra, Sp.PD ________________\nTanggal: 23/11/2026\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      }
+    ]
+  },
+  "T076_paket_duplikat.pdf": {
+    "condition": "paket_duplikat",
+    "pages": [
+      {
+        "source": "DOC-09_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-10_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "        RS NUSA ARUNIKA\n          Form. 10\n\n       BON / NOTA PELAYANAN\n\n\n\nNomor\nUJI-NOTA-001\nTanggal\n23/11/2026\nPasien\nRizky Aditya Pratama\nLayanan\nLaboratorium\nJumlah\nRp350.000\n\n           Komponen billing, bukan tagihan tambahan.\n\n\n\n\n\nDATA UJI - TIDAK SAH UNTUK KLAIM"
+      },
+      {
+        "source": "DOC-09_Master_A.pdf",
+        "operations": [],
+        "reference_text_before_degradation": "                   RS NUSA ARUNIKA\n                                         Form. 09\n                   KUITANSI TRANSAKSI PASIEN\n\n\n\nPasien                        Rizky Aditya Pratama\n\nNo. RM                     UJI-RM-0001\n\nNo. SEP                     UJI-SEP-0001\n\nNomor                     UJI-KWT-0001\n\nTanggal                      27/11/2026\n\nUraian                         Rincian biaya rawat inap\n\nNominal                     Rp7.850.000\n\nTerbilang                     Tujuh juta delapan ratus lima puluh ribu rupiah\n\n\nPetugas / pengesahan: ________________\n\nBukan bukti pembayaran pasien JKN atau penagihan kepada peserta.\n\n\n\n\n\n                          DATA UJI - TIDAK SAH UNTUK KLAIM"
+      }
+    ]
+  },
+  "T077_halaman_putih.pdf": {
+    "condition": "halaman_putih",
+    "pages": [
+      {
+        "source": null,
+        "reference_text_before_degradation": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+# Batch 3 — Referensi dan QA
+
+- PerBPJS 7/2018 Pasal 20 a, e, h (halaman 15): https://www.peraturan.go.id/files/bn1712-2018.pdf. SEP, SPRI dan luaran sistem klaim dipersyaratkan; pengesahan SEP oleh peserta/keluarga atau cap jempol direpresentasikan dengan placeholder simulasi. Surat rujukan tidak tercantum sebagai lampiran universal Pasal 20.
+- Panduan VClaim 2 RSUD M. Natsir, PPID Sumbar, halaman cetak 18–20: https://ppid.sumbarprov.go.id/fitur/publicfile/view/MjU3MDc0MzZjZTM2NmY1ZjE1ZGI5YjAwMTc0YTlhNDUxOWIxNjlmMGJjNTAwOWJkMDg3NWZkZDk4Njk0YjQ0MjU1NWNlMDA0MDQzMTkyZTQxOWU0NTJjOTE4ODE4ZTYyNjI5ZDlmYTc2NzMwMTlmYTYxZmRkNGY0NmU5OTg2MTI2V3UvQzZxUmV5d0orZkt5aEljZU9oNWpBUWt5ZmozSFc4TmhMSERiRE9OVHJCeFYxVlkxOS95a3E0cGRuMnlMUUVTT1ViSUNkUCs2R2NnVTN0RGxLMUxVaXlRbmRUU1NEaVNndE1SUXpoakF0YjdiQzVqYmxyN2ZsN0ZlVGczTTErNHZMS0tINzNGcUJPUzgvMGZNNkE9PQ%3D%3D — deskripsi contoh SEP rawat inap dan input SPRI dapat diakses, screenshot halaman gagal. Bukan bukti autentikasi layout.
+- Rujukan: https://rspon.go.id/pdf/informasi/standar-pelayanan-rspon.pdf — referensi proses, bukan blanko.
+- Luaran klaim: https://satusehat.kemkes.go.id/platform/docs/id/interoperability/klaim-bpjs/ — referensi pertukaran data, bukan template cetak E-Klaim.
+
+## Batasan
+Dua layout per jenis adalah variasi sintetis; bukan dua formulir RS asli. Semua field yang diketahui dari contoh SEP direpresentasikan, kecuali teks legal asli diganti penanda simulasi. Kolom yang tidak ditetapkan pada episode diberi keterangan. Poli penyakit dalam, nomor SPRI dan registrasi adalah penambahan sintetis. Tidak ada nomor peserta aktif, logo resmi, barcode, tanda tangan atau hasil grouper sah. Belum terverifikasi terhadap SOP internal BPJS terbaru atau seluruh format antar RS. Blanko untuk simulasi OCR saja, bukan blanko operasional. Data episode dicocokkan dengan Batch 1/2 dan paket awal. Billing bukan nilai klaim.
